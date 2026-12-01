@@ -1,0 +1,47 @@
+{
+  "Shirts & Tops": [
+    "Sleeve Style",
+    "Neckline",
+    "Pattern",
+    "Fastening Style",
+    "Active Style",
+    "Shoulder Style"
+  ],
+  "Dresses": [
+    "Sleeve Style",
+    "Length",
+    "Neckline",
+    "Pattern",
+    "Shoulder Style"
+  ],
+  "Shoes": [
+    "Type",
+    "Silhouette",
+    "Style",
+    "Athletic Shoe Style",
+    "Heel Height",
+    "Shaft Height",
+    "Heel Style",
+    "Toe Style",
+    "Boot Style",
+    "Pattern",
+    "Dance Shoe Style",
+    "Baby Department"
+  ],
+  "Watches": [
+    "Watch Movement",
+    "Display",
+    "Mechanical Movement",
+    "Style"
+  ],
+  "Coats & Jackets": [
+    "Style",
+    "Type",
+    "Pattern"
+  ],
+  "Headphones & Headsets": [
+    "Style",
+    "Connectivity",
+    "Wireless Type"
+  ]
+}

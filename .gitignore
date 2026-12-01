@@ -1,0 +1,15 @@
+# environments / caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# third-party repo and raw data (rebuilt by scripts/)
+MAVE/
+data/*.jsonl
+data/meta_subset.json
+data/candidate_asins.txt
+data/texts_counts
+
+# model checkpoints (live on Google Drive)
+checkpoints/
+upload_to_github/

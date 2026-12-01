@@ -1,0 +1,14 @@
+# data preparation (local, CPU)
+apache-beam
+absl-py
+beautifulsoup4
+transformers
+jinja2
+
+# training / evaluation (Google Colab, GPU)
+torch
+peft
+accelerate
+bitsandbytes
+datasets
+matplotlib

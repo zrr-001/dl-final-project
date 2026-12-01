@@ -1,0 +1,1102 @@
+{"id": "B00YHBJG12", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Direct connect", "type": "hallucination"}
+{"id": "B00ZHA435G", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["Wired", "wired"], "pred": "3.5mm", "type": "wrong_value"}
+{"id": "B000IB2T78", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Cotton Weekender Jacket"], "pred": null, "type": "missed"}
+{"id": "B005X5L2PY", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Herringbone", "type": "hallucination"}
+{"id": "B00JIGQKQ0", "category": "Watches", "attribute": "Display", "gold": ["Digital", "digital"], "pred": "72 blue LED lights", "type": "wrong_value"}
+{"id": "B00JIGQKQ0", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Manual"], "pred": null, "type": "missed"}
+{"id": "B01577ZKNC", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long-Sleeve", "long sleeves"], "pred": "Long", "type": "wrong_value"}
+{"id": "B00LPRAXA4", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo Shirt", "Polo"], "pred": "Jersey", "type": "wrong_value"}
+{"id": "B00579L24W", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["Wireless Headphones", "wireless", "Wireless"], "pred": "<invalid>", "type": "wrong_value"}
+{"id": "B018SW9OLC", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Coat", "type": "hallucination"}
+{"id": "B01D4XNBKK", "category": "Shirts & Tops", "attribute": "Pattern", "gold": null, "pred": "TMZ Thing Wouldn't Understand Construction Worn Look", "type": "hallucination"}
+{"id": "B00IIIGOPG", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbud", "in-ear"], "pred": null, "type": "missed"}
+{"id": "B00JJ2A4TC", "category": "Shoes", "attribute": "Toe Style", "gold": ["Pointy Toe"], "pred": "Pointy", "type": "wrong_value"}
+{"id": "B00JJ2A4TC", "category": "Shoes", "attribute": "Type", "gold": null, "pred": "Heels", "type": "hallucination"}
+{"id": "B00FM7H5CM", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": null, "pred": "Future Suede Lite Perf V", "type": "hallucination"}
+{"id": "B004B9UCXG", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": "Miyota 8215", "type": "wrong_value"}
+{"id": "B004B9UCXG", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Casual", "type": "hallucination"}
+{"id": "B014TXQSW2", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Basketball"], "pred": "D Rose 773 IV", "type": "wrong_value"}
+{"id": "B014TXQSW2", "category": "Shoes", "attribute": "Type", "gold": ["Shoes"], "pred": "Basketball", "type": "wrong_value"}
+{"id": "B008UZII2O", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Pink leopard", "type": "hallucination"}
+{"id": "B00OP1YWS6", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Leather Blazer Coat Jacket"], "pred": "Pop", "type": "wrong_value"}
+{"id": "B00OP1YWS6", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Blazer"], "pred": "Woolen", "type": "wrong_value"}
+{"id": "B006BA8YEM", "category": "Watches", "attribute": "Mechanical Movement", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B00180UH18", "category": "Shoes", "attribute": "Type", "gold": ["Slide Sandals"], "pred": "Sandals", "type": "wrong_value"}
+{"id": "B004YAOE3Q", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Hearing aid compatible", "type": "hallucination"}
+{"id": "B00MXXBFYW", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Leather Jacket", "Leather Distressed Motorcycle Jacket", "leather jacket"], "pred": "Cafe Racer", "type": "wrong_value"}
+{"id": "B00MXXBFYW", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Motorcycle"], "pred": "Leather", "type": "wrong_value"}
+{"id": "B00V67YMXW", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Ankle"], "pred": null, "type": "missed"}
+{"id": "B00V67YMXW", "category": "Shoes", "attribute": "Type", "gold": null, "pred": "Ankle High", "type": "hallucination"}
+{"id": "B00PHPN71M", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": "white", "type": "wrong_value"}
+{"id": "B00PHPN71M", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz", "quartz Movement"], "pred": "Swiss quartz Eta", "type": "wrong_value"}
+{"id": "B00SAFDC3O", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress"], "pred": "50\"", "type": "wrong_value"}
+{"id": "B00FA7UD82", "category": "Shirts & Tops", "attribute": "Neckline", "gold": null, "pred": "Stoner", "type": "hallucination"}
+{"id": "B008ALHR8E", "category": "Shoes", "attribute": "Style", "gold": null, "pred": "Kendal", "type": "hallucination"}
+{"id": "B005FFRR1A", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "Quartz movement"], "pred": "Swiss Quartz", "type": "wrong_value"}
+{"id": "B00HZD1MK2", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pump", "pumps", "stiletto"], "pred": "Pointy Toe", "type": "wrong_value"}
+{"id": "B00HZD1MK2", "category": "Shoes", "attribute": "Style", "gold": ["Pump", "pumps"], "pred": "Classic", "type": "wrong_value"}
+{"id": "B00HZD1MK2", "category": "Shoes", "attribute": "Toe Style", "gold": ["Pointy Toe", "pointy toe"], "pred": "Pointy", "type": "wrong_value"}
+{"id": "B00XESEDB2", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": "Dual time", "type": "wrong_value"}
+{"id": "B00XESEDB2", "category": "Watches", "attribute": "Watch Movement", "gold": ["Movement : Quartz"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B0177T51LY", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["earphone"], "pred": null, "type": "missed"}
+{"id": "B0177T51LY", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth", "bluetooth"], "pred": "Wireless", "type": "wrong_value"}
+{"id": "B0073O8ITG", "category": "Shoes", "attribute": "Style", "gold": ["casual"], "pred": "Moc", "type": "wrong_value"}
+{"id": "B0073O8ITG", "category": "Shoes", "attribute": "Type", "gold": ["shoe", "shoes"], "pred": "Casual", "type": "wrong_value"}
+{"id": "B0027PW2UC", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "Horn", "type": "hallucination"}
+{"id": "B00F4GYA60", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Striped"], "pred": "Colorblocked", "type": "wrong_value"}
+{"id": "B00SWXMV40", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Plaid", "plaid"], "pred": "mini-plaid", "type": "wrong_value"}
+{"id": "B005S2FQOU", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "Flowy", "type": "hallucination"}
+{"id": "B000HX2WZQ", "category": "Watches", "attribute": "Display", "gold": null, "pred": "Silver", "type": "hallucination"}
+{"id": "B000HX2WZQ", "category": "Watches", "attribute": "Watch Movement", "gold": ["quartz", "Quartz movement"], "pred": "Japanese Quartz", "type": "wrong_value"}
+{"id": "B01GFJSFQU", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": null, "pred": "Button", "type": "hallucination"}
+{"id": "B01GFJSFQU", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo Shirt"], "pred": "Round", "type": "wrong_value"}
+{"id": "B01GFJSFQU", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short-Sleeved"], "pred": "Short", "type": "wrong_value"}
+{"id": "B008PVURDG", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": null, "pred": "Slip-On", "type": "hallucination"}
+{"id": "B008PVURDG", "category": "Shoes", "attribute": "Type", "gold": ["Shoes"], "pred": "Classic apron style", "type": "wrong_value"}
+{"id": "B00AAH8ULY", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Tall", "type": "hallucination"}
+{"id": "B00AAH8ULY", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Coat", "type": "hallucination"}
+{"id": "B01D4NAFYA", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": null, "pred": "Button", "type": "hallucination"}
+{"id": "B00XUZZXVS", "category": "Shoes", "attribute": "Heel Height", "gold": ["High Heels", "High Heel"], "pred": "4.25 Inches", "type": "wrong_value"}
+{"id": "B00XUZZXVS", "category": "Shoes", "attribute": "Silhouette", "gold": ["Stiletto"], "pred": "Ankle Strap", "type": "wrong_value"}
+{"id": "B00XUZZXVS", "category": "Shoes", "attribute": "Type", "gold": ["Shoes"], "pred": "Dress Shoes", "type": "wrong_value"}
+{"id": "B00ZYTYCHY", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00HS8XPXG", "category": "Dresses", "attribute": "Length", "gold": ["Midi", "midi"], "pred": "40cm", "type": "wrong_value"}
+{"id": "B01A81RH74", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Leopard Pattern"], "pred": "Leopard", "type": "wrong_value"}
+{"id": "B01A81RH74", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": "Long Outwear Hooded", "type": "wrong_value"}
+{"id": "B004YVOPI4", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "Two-Piece", "type": "hallucination"}
+{"id": "B00ID9X2BO", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz Movement"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B00M0GDK9K", "category": "Watches", "attribute": "Watch Movement", "gold": ["Movement: Quartz"], "pred": null, "type": "missed"}
+{"id": "B004XF7G3C", "category": "Watches", "attribute": "Display", "gold": null, "pred": "Grey double layer dial", "type": "hallucination"}
+{"id": "B004XF7G3C", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Sporty", "type": "hallucination"}
+{"id": "B000FIJQSY", "category": "Watches", "attribute": "Display", "gold": null, "pred": "Mother-of-pearl dial", "type": "hallucination"}
+{"id": "B000FIJQSY", "category": "Watches", "attribute": "Watch Movement", "gold": ["quartz movement"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B000SY88RA", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "2.5mm", "type": "hallucination"}
+{"id": "B000SY88RA", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphones", "earbud"], "pred": "Super lightweight slim design", "type": "wrong_value"}
+{"id": "B01AWN5F6S", "category": "Dresses", "attribute": "Shoulder Style", "gold": ["Off Shoulder"], "pred": "Cold shoulder", "type": "wrong_value"}
+{"id": "B00X5B2OKK", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Moto"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B015P3UYUW", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Stripe"], "pred": null, "type": "missed"}
+{"id": "B01DPMT8LQ", "category": "Shirts & Tops", "attribute": "Pattern", "gold": null, "pred": "Carnivorous Plant", "type": "hallucination"}
+{"id": "B0043EVI4G", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Crew", "type": "wrong_value"}
+{"id": "B00XLF23B0", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["Golf"], "pred": null, "type": "missed"}
+{"id": "B00XLF23B0", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo"], "pred": "Rib knit collar", "type": "wrong_value"}
+{"id": "B00MMLXF52", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "<invalid>", "type": "hallucination"}
+{"id": "B015XIGYWG", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Dual Ear", "type": "hallucination"}
+{"id": "B00U3TANZ0", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz", "quartz movement"], "pred": "Japanese quartz 3-hand movement with sweeping second-hand and date", "type": "wrong_value"}
+{"id": "B015K85UHE", "category": "Watches", "attribute": "Display", "gold": null, "pred": "quartz movement", "type": "hallucination"}
+{"id": "B00IOQH88E", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz Movement"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B00BXYRGFY", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "scoop", "type": "hallucination"}
+{"id": "B00RZV73BQ", "category": "Shoes", "attribute": "Heel Height", "gold": ["Flat", "flat"], "pred": "0.75\"", "type": "wrong_value"}
+{"id": "B00RZV73BQ", "category": "Shoes", "attribute": "Style", "gold": ["casual"], "pred": "Comfort flat flexible lightweight", "type": "wrong_value"}
+{"id": "B01GRVRU3A", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Plaid", "plaid"], "pred": "Western Plaid", "type": "wrong_value"}
+{"id": "B01GRVRU3A", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["long sleeve"], "pred": "Long", "type": "wrong_value"}
+{"id": "B0058Y940A", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz movement"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B016HYGHAO", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress"], "pred": "54.3", "type": "wrong_value"}
+{"id": "B00ATUK0Y2", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz Movement"], "pred": "Swiss quartz", "type": "wrong_value"}
+{"id": "B00HL6CTX2", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Striped", "striped"], "pred": null, "type": "missed"}
+{"id": "B00E8NBVM6", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Casual", "type": "hallucination"}
+{"id": "B0131I6XGC", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Twill Varsity-Style Jacket", "twill jacket"], "pred": "Varsity-style", "type": "wrong_value"}
+{"id": "B0131I6XGC", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Varsity", "varsity"], "pred": "Jacket", "type": "wrong_value"}
+{"id": "B0117NHAQ0", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Emoji"], "pred": null, "type": "missed"}
+{"id": "B0090ZL4PQ", "category": "Watches", "attribute": "Watch Movement", "gold": ["quartz movement"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B00BR3KQBW", "category": "Shoes", "attribute": "Silhouette", "gold": null, "pred": "Heels", "type": "hallucination"}
+{"id": "B00BR3KQBW", "category": "Shoes", "attribute": "Type", "gold": ["Shoes"], "pred": "Platforms", "type": "wrong_value"}
+{"id": "B00WTOF118", "category": "Shoes", "attribute": "Style", "gold": ["Vans"], "pred": "Sk8-Hi", "type": "wrong_value"}
+{"id": "B00WTOF118", "category": "Shoes", "attribute": "Toe Style", "gold": null, "pred": "Round", "type": "hallucination"}
+{"id": "B00LJI6WOK", "category": "Shoes", "attribute": "Silhouette", "gold": ["Flats"], "pred": null, "type": "missed"}
+{"id": "B00LJI6WOK", "category": "Shoes", "attribute": "Type", "gold": ["Sandals"], "pred": null, "type": "missed"}
+{"id": "B001TK3ACA", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Wireless", "type": "wrong_value"}
+{"id": "B00W88HJSI", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Tank Top"], "pred": "V-neck", "type": "wrong_value"}
+{"id": "B014BZQ7VA", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Leather Men's Lambskin Leather Bomber Biker Wear Jacket", "Biker Jacket"], "pred": "Bomber", "type": "wrong_value"}
+{"id": "B014BZQ7VA", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Bomber"], "pred": "Jacket", "type": "wrong_value"}
+{"id": "B00YGI472E", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["plaid"], "pred": "Large Check", "type": "wrong_value"}
+{"id": "B01A6NMK4E", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["earphone"], "pred": "FBI Style", "type": "wrong_value"}
+{"id": "B013J5O1LG", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["Golf"], "pred": null, "type": "missed"}
+{"id": "B013J5O1LG", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Golf Polo", "Polo"], "pred": null, "type": "missed"}
+{"id": "B00DPSH3X6", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphones", "Earbuds", "ear buds", "in-ear", "earphone"], "pred": null, "type": "missed"}
+{"id": "B007X7RAVK", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz", "Quartz Movement"], "pred": "japanese-quartz", "type": "wrong_value"}
+{"id": "B00Q8GE8KS", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": "Multi-function", "type": "wrong_value"}
+{"id": "B00Q8GE8KS", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement"], "pred": "Swiss quartz", "type": "wrong_value"}
+{"id": "B00U6CE30A", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Striped", "stripes"], "pred": "Wide-stripes", "type": "wrong_value"}
+{"id": "B0030IU0ZY", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B00JWV9R3O", "category": "Dresses", "attribute": "Neckline", "gold": ["V-neck"], "pred": null, "type": "missed"}
+{"id": "B018F1HU3A", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Stripe"], "pred": null, "type": "missed"}
+{"id": "B01DX5LA98", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Bootie", "bootie"], "pred": "approximately 6\"", "type": "wrong_value"}
+{"id": "B003S0JDVQ", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Casual", "type": "hallucination"}
+{"id": "B00AR4N40W", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "The North Face Men's Gotham Jacket", "type": "hallucination"}
+{"id": "B01CHXLSFS", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds", "Earphones", "earbuds", "earphones"], "pred": null, "type": "missed"}
+{"id": "B01CHXLSFS", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth", "BLUETOOTH", "bluetooth"], "pred": "Wireless", "type": "wrong_value"}
+{"id": "B00025FQIO", "category": "Watches", "attribute": "Mechanical Movement", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B01255TZ2Q", "category": "Shoes", "attribute": "Type", "gold": ["Shoe", "shoe"], "pred": "Lace-up Shoe", "type": "wrong_value"}
+{"id": "B0146X69W4", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": ["Button-Down"], "pred": "Button Front", "type": "wrong_value"}
+{"id": "B0146X69W4", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve", "button cuffs"], "pred": "Long", "type": "wrong_value"}
+{"id": "B0058XIXDK", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Soccer"], "pred": "Turf", "type": "wrong_value"}
+{"id": "B0058XIXDK", "category": "Shoes", "attribute": "Type", "gold": ["shoe", "shoes"], "pred": "Soccer", "type": "wrong_value"}
+{"id": "B000MPNUE6", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "Bud-style", "type": "hallucination"}
+{"id": "B00BAZBQNO", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "Not specified", "type": "hallucination"}
+{"id": "B00JMEBR4I", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Long-Sleeve", "long sleeves"], "pred": "Long", "type": "wrong_value"}
+{"id": "B00T6BJPZU", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphones", "Earbuds", "earphone"], "pred": null, "type": "missed"}
+{"id": "B00SAUY18Y", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Moto Jacket", "moto jacket"], "pred": "Moto", "type": "wrong_value"}
+{"id": "B00SAUY18Y", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Moto", "moto"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00TZT4BP2", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["In-Ear"], "pred": null, "type": "missed"}
+{"id": "B00J7KALNA", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeves"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00BZU27FU", "category": "Shoes", "attribute": "Style", "gold": ["streetwear"], "pred": "Dunk High Pro", "type": "wrong_value"}
+{"id": "B00I9SCMCE", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement", "quartz"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B0066WMXUQ", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Sleek Design", "type": "hallucination"}
+{"id": "B00HA4DIY4", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["Wireless"], "pred": "3.5mm jack", "type": "wrong_value"}
+{"id": "B00HA4DIY4", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphones", "EARPHONES"], "pred": "Gold", "type": "wrong_value"}
+{"id": "B00BY3KQJM", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Trench coat", "type": "hallucination"}
+{"id": "B00BY3KQJM", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Trench Coat", "Trench coat"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00D4EE5XC", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Dress Shirt", "dress shirt"], "pred": null, "type": "missed"}
+{"id": "B00I5ARE2Y", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Swiss Automatic", "type": "wrong_value"}
+{"id": "B00GNXYE50", "category": "Dresses", "attribute": "Neckline", "gold": ["V-Neck"], "pred": "Sweetheart", "type": "wrong_value"}
+{"id": "B00GNXYE50", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Sleeveless"], "pred": "V-Neck", "type": "wrong_value"}
+{"id": "B00KNGRSD8", "category": "Dresses", "attribute": "Shoulder Style", "gold": null, "pred": "Chiffon", "type": "hallucination"}
+{"id": "B001GHWS06", "category": "Watches", "attribute": "Watch Movement", "gold": ["quartz movement"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B00COK9IWK", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Tank Top"], "pred": "None", "type": "wrong_value"}
+{"id": "B00OXP96CG", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Bomber"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B009G1VADU", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Relaxed Fit", "type": "hallucination"}
+{"id": "B009G1VADU", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Parkas"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B019NFSZ4K", "category": "Shoes", "attribute": "Type", "gold": ["boot"], "pred": "Winter Boot", "type": "wrong_value"}
+{"id": "B009A2SBMS", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": "Beige leather strap", "type": "wrong_value"}
+{"id": "B009A2SBMS", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz Movement", "quartz"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B00E6GI4RU", "category": "Watches", "attribute": "Mechanical Movement", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B019IACE24", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Wireless", "type": "wrong_value"}
+{"id": "B00W8H05GC", "category": "Coats & Jackets", "attribute": "Style", "gold": ["everyday", "casual"], "pred": "Anorak", "type": "wrong_value"}
+{"id": "B00W8H05GC", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Anorak Jacket"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00IHIBUJM", "category": "Dresses", "attribute": "Pattern", "gold": ["Floral"], "pred": null, "type": "missed"}
+{"id": "B00GJ35SIG", "category": "Dresses", "attribute": "Pattern", "gold": ["Leopard", "leopard"], "pred": "Leopard-Print", "type": "wrong_value"}
+{"id": "B00EVRYC9S", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo", "polo"], "pred": null, "type": "missed"}
+{"id": "B00EVRYC9S", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["short sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00NB6E62S", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Japanese automatic", "type": "wrong_value"}
+{"id": "B009WT9BM8", "category": "Shoes", "attribute": "Boot Style", "gold": null, "pred": "Platform", "type": "hallucination"}
+{"id": "B01C35JM08", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "<invalid>", "type": "hallucination"}
+{"id": "B007LCOXC6", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["Golf"], "pred": null, "type": "missed"}
+{"id": "B007LCOXC6", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": null, "pred": "Three-button placket", "type": "hallucination"}
+{"id": "B007LCOXC6", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo"], "pred": "Rib-knit collar", "type": "wrong_value"}
+{"id": "B007LCOXC6", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Open-hem", "type": "wrong_value"}
+{"id": "B00DZ8L04E", "category": "Shoes", "attribute": "Heel Height", "gold": ["Stiletto"], "pred": null, "type": "missed"}
+{"id": "B00DZ8L04E", "category": "Shoes", "attribute": "Heel Style", "gold": ["Stiletto"], "pred": null, "type": "missed"}
+{"id": "B00DZ8L04E", "category": "Shoes", "attribute": "Style", "gold": ["Stiletto"], "pred": "Platform", "type": "wrong_value"}
+{"id": "B013PXBMQ4", "category": "Watches", "attribute": "Watch Movement", "gold": ["quartz movement"], "pred": "Precision Quartz", "type": "wrong_value"}
+{"id": "B01CDMSX5G", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": ["Hawaiian Shirt"], "pred": null, "type": "missed"}
+{"id": "B01CDMSX5G", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Flowers"], "pred": null, "type": "missed"}
+{"id": "B003VOVVQ4", "category": "Shoes", "attribute": "Heel Height", "gold": ["high heel"], "pred": "3 inches", "type": "wrong_value"}
+{"id": "B003VOVVQ4", "category": "Shoes", "attribute": "Type", "gold": ["Boot", "boots"], "pred": "Strappy Boots", "type": "wrong_value"}
+{"id": "B009GBYUNC", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": null, "type": "missed"}
+{"id": "B009GBYUNC", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": "Automatic Swiss mechanical self-winding movement", "type": "wrong_value"}
+{"id": "B018K77HTQ", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": null, "type": "missed"}
+{"id": "B0184DR48K", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Striped"], "pred": null, "type": "missed"}
+{"id": "B0184DR48K", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Fleece Mock Neck Jacket"], "pred": null, "type": "missed"}
+{"id": "B00BF4O6IM", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Fleece Barn Jacket", "Softshell"], "pred": "Anorak", "type": "wrong_value"}
+{"id": "B00BF4O6IM", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Anorak"], "pred": "Outerwear", "type": "wrong_value"}
+{"id": "B017MF56JU", "category": "Shoes", "attribute": "Heel Style", "gold": null, "pred": "<invalid>", "type": "hallucination"}
+{"id": "B00FPW91DK", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Strappy"], "pred": null, "type": "missed"}
+{"id": "B002R0PCP4", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Purple resin", "type": "hallucination"}
+{"id": "B00R643FVO", "category": "Watches", "attribute": "Watch Movement", "gold": ["Automatic Watch", "Automatic movement", "automatic movement"], "pred": "Swiss", "type": "wrong_value"}
+{"id": "B00080O0UI", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "<invalid>", "type": "hallucination"}
+{"id": "B00NUJCFT2", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Motorcycle Jacket"], "pred": "Classic", "type": "wrong_value"}
+{"id": "B003XIJKXO", "category": "Shoes", "attribute": "Style", "gold": ["Pump", "pump"], "pred": "Open-Toe", "type": "wrong_value"}
+{"id": "B003XIJKXO", "category": "Shoes", "attribute": "Type", "gold": ["Boot"], "pred": "Pump", "type": "wrong_value"}
+{"id": "B00DKNB9WC", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Running Shoe"], "pred": "Evo", "type": "wrong_value"}
+{"id": "B00DKNB9WC", "category": "Shoes", "attribute": "Type", "gold": ["Shoe"], "pred": "Running", "type": "wrong_value"}
+{"id": "B00Q4J0ZHO", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Neckband", "type": "wrong_value"}
+{"id": "B00WZNEREA", "category": "Dresses", "attribute": "Length", "gold": ["Maxi"], "pred": "47.2\"", "type": "wrong_value"}
+{"id": "B000OR01J4", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["wireless"], "pred": "<invalid>", "type": "wrong_value"}
+{"id": "B00TF6HO7C", "category": "Dresses", "attribute": "Neckline", "gold": null, "pred": "Lace", "type": "hallucination"}
+{"id": "B00TF6HO7C", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Sleeveless"], "pred": "Splicing", "type": "wrong_value"}
+{"id": "B005HUZOVS", "category": "Watches", "attribute": "Display", "gold": null, "pred": "Quartz", "type": "hallucination"}
+{"id": "B005HUZOVS", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz"], "pred": "Swiss Made", "type": "wrong_value"}
+{"id": "B008UX1K0S", "category": "Watches", "attribute": "Mechanical Movement", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B0142Q7P6O", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "No", "type": "hallucination"}
+{"id": "B01EILFNIK", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo", "Polo Shirt", "polo collar"], "pred": "Ribbed polo collar", "type": "wrong_value"}
+{"id": "B01EILFNIK", "category": "Shirts & Tops", "attribute": "Shoulder Style", "gold": null, "pred": "Two-button placket", "type": "hallucination"}
+{"id": "B00J9UF1XI", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Striped", "Stripe"], "pred": "Reverse Striped", "type": "wrong_value"}
+{"id": "B0116NLTDG", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphone", "Earphones", "earbud", "earbuds", "in-ear"], "pred": null, "type": "missed"}
+{"id": "B00KAIJGFC", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphones", "Earbuds", "ear buds", "in-ear", "earphone"], "pred": null, "type": "missed"}
+{"id": "B01B5IK69U", "category": "Dresses", "attribute": "Neckline", "gold": ["Round neckline"], "pred": "Round", "type": "wrong_value"}
+{"id": "B00KIW9VOG", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Japanese Automatic", "type": "wrong_value"}
+{"id": "B00A2JNGLY", "category": "Watches", "attribute": "Watch Movement", "gold": ["quartz movement", "Quartz"], "pred": null, "type": "missed"}
+{"id": "B00EYPOLXY", "category": "Dresses", "attribute": "Neckline", "gold": ["Sweetheart Bust", "sweetheart neckline"], "pred": "Sweetheart", "type": "wrong_value"}
+{"id": "B00EYPOLXY", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "Strapless", "type": "hallucination"}
+{"id": "B00H2XS98I", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["automatic"], "pred": "Yes", "type": "wrong_value"}
+{"id": "B015668IYM", "category": "Dresses", "attribute": "Length", "gold": null, "pred": "36", "type": "hallucination"}
+{"id": "B009XBOA8A", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": "White dial", "type": "wrong_value"}
+{"id": "B009XBOA8A", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement", "Quartz movement"], "pred": "Swiss quartz", "type": "wrong_value"}
+{"id": "B00I85DBSW", "category": "Shoes", "attribute": "Type", "gold": ["Boot", "boot", "boots"], "pred": "Work Boot", "type": "wrong_value"}
+{"id": "B019MX9KNS", "category": "Dresses", "attribute": "Length", "gold": ["Midi"], "pred": null, "type": "missed"}
+{"id": "B019MX9KNS", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["3/4 Sleeve"], "pred": "3/4", "type": "wrong_value"}
+{"id": "B00TQR44H8", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["short sleeves"], "pred": "Short", "type": "wrong_value"}
+{"id": "B005EJMW8U", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Down coat", "type": "hallucination"}
+{"id": "B00CCT2CE4", "category": "Shirts & Tops", "attribute": "Pattern", "gold": null, "pred": "Wanna Split A Pineapple?", "type": "hallucination"}
+{"id": "B00296RWJK", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": null, "pred": "Power", "type": "hallucination"}
+{"id": "B00296RWJK", "category": "Shoes", "attribute": "Pattern", "gold": ["Polka Dot", "polka dot"], "pred": "All-over polka dot print, Accent bow on strap", "type": "wrong_value"}
+{"id": "B00296RWJK", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pump"], "pred": "Exaggerated", "type": "wrong_value"}
+{"id": "B00296RWJK", "category": "Shoes", "attribute": "Type", "gold": ["Shoes", "shoe"], "pred": "Teeze", "type": "wrong_value"}
+{"id": "B000CZ0RD8", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Studio"], "pred": "Closed", "type": "wrong_value"}
+{"id": "B00EF42PNW", "category": "Shirts & Tops", "attribute": "Neckline", "gold": null, "pred": "Original", "type": "hallucination"}
+{"id": "B00HVBJHCS", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz movement"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B007POS5XS", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo Shirt", "polo", "Pique polo"], "pred": null, "type": "missed"}
+{"id": "B00Z54RPLS", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["In-ear", "Earbuds", "Earphone", "ear buds"], "pred": "Metal", "type": "wrong_value"}
+{"id": "B004ARQO72", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Swiss Automatic", "type": "wrong_value"}
+{"id": "B00UL8PWXG", "category": "Dresses", "attribute": "Pattern", "gold": ["Floral"], "pred": "Embellished florals", "type": "wrong_value"}
+{"id": "B003QOYSTQ", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short-Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B003L2G9EA", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "Quartz Movement"], "pred": "Japanese Quartz", "type": "wrong_value"}
+{"id": "B00OTFS2N4", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Rechargeable", "type": "wrong_value"}
+{"id": "B00OZPEHBE", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": ["Button-Front", "button-front"], "pred": "Checked button-front", "type": "wrong_value"}
+{"id": "B00OZPEHBE", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["button down"], "pred": "Patch chest pocket", "type": "wrong_value"}
+{"id": "B00DNNQBHM", "category": "Shoes", "attribute": "Dance Shoe Style", "gold": null, "pred": "Thong Sandals", "type": "hallucination"}
+{"id": "B00RN7847Y", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Long", "type": "wrong_value"}
+{"id": "B00PQDIJYU", "category": "Dresses", "attribute": "Pattern", "gold": ["Floral", "floral"], "pred": "Floral Lace", "type": "wrong_value"}
+{"id": "B00PQDIJYU", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Long Sleeves", "long sleeves"], "pred": "Semi Sheer", "type": "wrong_value"}
+{"id": "B004W24BHU", "category": "Dresses", "attribute": "Pattern", "gold": null, "pred": "Rosette", "type": "hallucination"}
+{"id": "B00VVJAXNS", "category": "Shoes", "attribute": "Type", "gold": ["Boot", "boot"], "pred": "Ankle boot", "type": "wrong_value"}
+{"id": "B00AF6TNPC", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": "Helly Hansen Women's Kirkwall Hooded Lightweight Waterpoof Windproof Raincoat Jacket", "type": "wrong_value"}
+{"id": "B00AF6TNPC", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Coat", "type": "hallucination"}
+{"id": "B00MGNICG8", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": null, "pred": "Slip-on", "type": "hallucination"}
+{"id": "B00CSUBK0Y", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz movement"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B00HVQMYB4", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "Quartz movement", "quartz movement"], "pred": "Swiss quartz", "type": "wrong_value"}
+{"id": "B001UE6HZM", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "IPOD, IPHONE, MP3, AND MUSIC PLAYERS", "type": "hallucination"}
+{"id": "B013S4ECZI", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Camo", "CAMO"], "pred": "camo tank prints all over", "type": "wrong_value"}
+{"id": "B00SLVY6MI", "category": "Shoes", "attribute": "Boot Style", "gold": null, "pred": "Peep Toe", "type": "hallucination"}
+{"id": "B015SERS8E", "category": "Shoes", "attribute": "Type", "gold": null, "pred": "Nike Kd Trey 5 Ill", "type": "hallucination"}
+{"id": "B00Y0TIDW4", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress"], "pred": null, "type": "missed"}
+{"id": "B00Y0TIDW4", "category": "Dresses", "attribute": "Shoulder Style", "gold": null, "pred": "Lace banding traces the placket and arm openings", "type": "hallucination"}
+{"id": "B00E89ASTM", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "Two detachable cables", "type": "hallucination"}
+{"id": "B00BLZGJ1W", "category": "Dresses", "attribute": "Length", "gold": ["Mini"], "pred": "76cm", "type": "wrong_value"}
+{"id": "B002Y3R856", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Japan automatic, 21 jewels", "type": "wrong_value"}
+{"id": "B002Y3R856", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Casual", "type": "hallucination"}
+{"id": "B00GUDE2XW", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Unisex Dual Movement Analog & Digital Waterproof Watch", "type": "hallucination"}
+{"id": "B006J76UTS", "category": "Watches", "attribute": "Display", "gold": ["analog"], "pred": "Black analog chronograph dial", "type": "wrong_value"}
+{"id": "B006J76UTS", "category": "Watches", "attribute": "Watch Movement", "gold": null, "pred": "Nonstandard Battery", "type": "hallucination"}
+{"id": "B001HZYWZ6", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["running"], "pred": "Silver/Pavement/Wht", "type": "wrong_value"}
+{"id": "B01BX625RU", "category": "Dresses", "attribute": "Neckline", "gold": ["Round Neck", "round neck"], "pred": "Round", "type": "wrong_value"}
+{"id": "B0085F6N9E", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Jacket", "type": "hallucination"}
+{"id": "B019OU4EJO", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Ankle Boot"], "pred": null, "type": "missed"}
+{"id": "B019OU4EJO", "category": "Shoes", "attribute": "Style", "gold": ["Fashion Sneaker"], "pred": "Stylish", "type": "wrong_value"}
+{"id": "B008G8UDX2", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pump", "pumps"], "pred": "Studded", "type": "wrong_value"}
+{"id": "B008G8UDX2", "category": "Shoes", "attribute": "Style", "gold": ["Pump", "pumps"], "pred": "Neon Trimmed", "type": "wrong_value"}
+{"id": "B00BNQ5I7A", "category": "Shoes", "attribute": "Heel Style", "gold": null, "pred": "Peep-Toe", "type": "hallucination"}
+{"id": "B00JT8YO92", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphone", "earbuds"], "pred": "Universal Vibration Neckband", "type": "wrong_value"}
+{"id": "B00JT8YO92", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Wireless", "type": "wrong_value"}
+{"id": "B0073XE440", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": null, "pred": "Espadrille", "type": "hallucination"}
+{"id": "B018A8LCFK", "category": "Dresses", "attribute": "Length", "gold": ["Ball Gown", "Gown"], "pred": null, "type": "missed"}
+{"id": "B018A8LCFK", "category": "Dresses", "attribute": "Pattern", "gold": null, "pred": "Beading", "type": "hallucination"}
+{"id": "B00LNHWZ0C", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Tank Top"], "pred": null, "type": "missed"}
+{"id": "B01EUYC5RC", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Windbreaker"], "pred": "Jacket", "type": "wrong_value"}
+{"id": "B01FV285EO", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Long Sleeve", "Long sleeve"], "pred": "Long", "type": "wrong_value"}
+{"id": "B000O1KTWE", "category": "Shoes", "attribute": "Heel Style", "gold": ["Wedge"], "pred": "Platform", "type": "wrong_value"}
+{"id": "B011N963MU", "category": "Watches", "attribute": "Watch Movement", "gold": ["Movement:Quartz"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B017KQCUIG", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "3.5mm jack", "type": "hallucination"}
+{"id": "B00AKJ16FE", "category": "Shoes", "attribute": "Dance Shoe Style", "gold": null, "pred": "Double Zip", "type": "hallucination"}
+{"id": "B00AKJ16FE", "category": "Shoes", "attribute": "Shaft Height", "gold": null, "pred": "Medium", "type": "hallucination"}
+{"id": "B00AKJ16FE", "category": "Shoes", "attribute": "Silhouette", "gold": null, "pred": "All Star", "type": "hallucination"}
+{"id": "B00AKJ16FE", "category": "Shoes", "attribute": "Style", "gold": ["Converse"], "pred": "Unisex", "type": "wrong_value"}
+{"id": "B013FG51WC", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Crew Neck", "crew neck"], "pred": "Crew", "type": "wrong_value"}
+{"id": "B013FG51WC", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve", "long sleeve"], "pred": "Batwing", "type": "wrong_value"}
+{"id": "B005SMY6O6", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Plaid"], "pred": "Polish Plaid", "type": "wrong_value"}
+{"id": "B00EP2N1IC", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Tie Dye", "type": "wrong_value"}
+{"id": "B0119871YY", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": "Imported Swiss Automatic Mechanical Self-winding Movement", "type": "wrong_value"}
+{"id": "B0119871YY", "category": "Watches", "attribute": "Watch Movement", "gold": ["Mechanical"], "pred": "High hardness sapphire crystal, high temperature resistance and super anti-corrosion.", "type": "wrong_value"}
+{"id": "B01G3OU83A", "category": "Dresses", "attribute": "Neckline", "gold": ["Halter"], "pred": null, "type": "missed"}
+{"id": "B01G3OU83A", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "halter", "type": "hallucination"}
+{"id": "B019PEH2DY", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve", "long sleeve", "LONG SLEEVE"], "pred": "semi-fit", "type": "wrong_value"}
+{"id": "B00EZ6Y58S", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Military Jacket"], "pred": "French Terry", "type": "wrong_value"}
+{"id": "B008EOOHIU", "category": "Shoes", "attribute": "Silhouette", "gold": ["pump"], "pred": "dress", "type": "wrong_value"}
+{"id": "B008EOOHIU", "category": "Shoes", "attribute": "Type", "gold": ["shoe", "Shoe", "shoes"], "pred": "pump", "type": "wrong_value"}
+{"id": "B0153RGZH6", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo Shirt"], "pred": null, "type": "missed"}
+{"id": "B0153RGZH6", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeved"], "pred": "Short", "type": "wrong_value"}
+{"id": "B019DU62SG", "category": "Dresses", "attribute": "Length", "gold": ["Midi"], "pred": null, "type": "missed"}
+{"id": "B013HBTN2O", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["Wired"], "pred": null, "type": "missed"}
+{"id": "B013HBTN2O", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["In-Ear", "earphones"], "pred": null, "type": "missed"}
+{"id": "B013HBTN2O", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Wired", "type": "hallucination"}
+{"id": "B0007IRSBO", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B01DVKGLXK", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress"], "pred": null, "type": "missed"}
+{"id": "B01DVKGLXK", "category": "Dresses", "attribute": "Pattern", "gold": ["Floral"], "pred": "Floral, Vintage Flare", "type": "wrong_value"}
+{"id": "B01DVKGLXK", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Cap Sleeve"], "pred": "Cap, Half", "type": "wrong_value"}
+{"id": "B00724IKOK", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": "Seagull TY2809 Automatic", "type": "wrong_value"}
+{"id": "B00724IKOK", "category": "Watches", "attribute": "Watch Movement", "gold": ["Automatic Watch", "Automatic movement"], "pred": "21-jewel Seagull TY2809 Automatic", "type": "wrong_value"}
+{"id": "B00GTA7SK0", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": "skeleton", "type": "wrong_value"}
+{"id": "B00GTA7SK0", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Japanese automatic", "type": "wrong_value"}
+{"id": "B00ZJEMQW2", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Gaming Headset", "gaming headset", "ear cup", "over the ear"], "pred": "Stereo", "type": "wrong_value"}
+{"id": "B00IDSZN1C", "category": "Shoes", "attribute": "Boot Style", "gold": null, "pred": "Goring", "type": "hallucination"}
+{"id": "B00X3EDSZE", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["O Neck"], "pred": "O", "type": "wrong_value"}
+{"id": "B00X3EDSZE", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00B50CEH6", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["On-Ear"], "pred": null, "type": "missed"}
+{"id": "B00HTLZ2DS", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hoodie", "Fleece Jacket"], "pred": "Hoodie, Zip Coat, Long Sweatshirt, Fleece Jacket", "type": "wrong_value"}
+{"id": "B000Q3CVW6", "category": "Shoes", "attribute": "Silhouette", "gold": ["Oxford"], "pred": null, "type": "missed"}
+{"id": "B005YR0X4W", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "Active", "type": "hallucination"}
+{"id": "B005YR0X4W", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Detachable", "type": "hallucination"}
+{"id": "B012HMGDA4", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Over The Knee"], "pred": "23", "type": "wrong_value"}
+{"id": "B01G56YXEQ", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Tank top"], "pred": null, "type": "missed"}
+{"id": "B00QT44U9I", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress", "Maxi"], "pred": "59.84\"", "type": "wrong_value"}
+{"id": "B00QT44U9I", "category": "Dresses", "attribute": "Pattern", "gold": null, "pred": "Blue Mermaid Peacock Feather", "type": "hallucination"}
+{"id": "B00IWUHPMG", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Automatic self-wind movement", "type": "wrong_value"}
+{"id": "B00IWUHPMG", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Stührling Original", "type": "hallucination"}
+{"id": "B00N847GSE", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphone"], "pred": "Universal", "type": "wrong_value"}
+{"id": "B00N847GSE", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Wireless", "type": "wrong_value"}
+{"id": "B00MP5O0H2", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress", "Maxi"], "pred": "<invalid>", "type": "wrong_value"}
+{"id": "B005DWMGSY", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Plaid", "plaid"], "pred": "diagonal printed plaid", "type": "wrong_value"}
+{"id": "B00RP36YD2", "category": "Dresses", "attribute": "Length", "gold": ["Midi"], "pred": "<invalid>", "type": "wrong_value"}
+{"id": "B00RP36YD2", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "None mentioned", "type": "hallucination"}
+{"id": "B01DS2YYB2", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Soft shell"], "pred": "Thin Summer Soft shell Waterproof Hiking Jacket", "type": "wrong_value"}
+{"id": "B00P0I5M0U", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphone"], "pred": "Neckband", "type": "wrong_value"}
+{"id": "B00P0I5M0U", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Built-in Li-ion Battery (USB Charging)", "type": "wrong_value"}
+{"id": "B006PA7U98", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Sleeveless"], "pred": "Side Pleated", "type": "wrong_value"}
+{"id": "B011NEFZ9C", "category": "Dresses", "attribute": "Length", "gold": ["Short Prom Dress", "Short"], "pred": null, "type": "missed"}
+{"id": "B01DXE685K", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth", "bluetooth"], "pred": "Mini", "type": "wrong_value"}
+{"id": "B00OD10ZYI", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "AOP", "type": "wrong_value"}
+{"id": "B01A12GIE8", "category": "Dresses", "attribute": "Length", "gold": ["Mini"], "pred": null, "type": "missed"}
+{"id": "B01A12GIE8", "category": "Dresses", "attribute": "Neckline", "gold": ["Halter Neck"], "pred": "Halter", "type": "wrong_value"}
+{"id": "B01A12GIE8", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Sleeveless"], "pred": "Strappy", "type": "wrong_value"}
+{"id": "B010KFOJO2", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "3.5mm", "type": "hallucination"}
+{"id": "B00L7POWEW", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": null, "type": "missed"}
+{"id": "B00L7POWEW", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz"], "pred": null, "type": "missed"}
+{"id": "B00DIJN7UA", "category": "Shoes", "attribute": "Heel Style", "gold": ["Wedge"], "pred": "Espadrille", "type": "wrong_value"}
+{"id": "B00DIJN7UA", "category": "Shoes", "attribute": "Toe Style", "gold": ["Round Toe"], "pred": "Round", "type": "wrong_value"}
+{"id": "B00APYBCO4", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress"], "pred": null, "type": "missed"}
+{"id": "B00APYBCO4", "category": "Dresses", "attribute": "Pattern", "gold": ["Stripe Maxi Dress"], "pred": "Matte Jersey Stripe", "type": "wrong_value"}
+{"id": "B00D1VJREU", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["In-Ear", "in-ear", "in-the-ear"], "pred": "Clip-on", "type": "wrong_value"}
+{"id": "B019XOE0BI", "category": "Dresses", "attribute": "Length", "gold": ["gown", "gowns"], "pred": null, "type": "missed"}
+{"id": "B00J9ZPBFQ", "category": "Dresses", "attribute": "Pattern", "gold": null, "pred": "Mesh", "type": "hallucination"}
+{"id": "B0052BAC8W", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Parka", "parka"], "pred": "Coats & Jackets", "type": "wrong_value"}
+{"id": "B00592VW2Y", "category": "Shoes", "attribute": "Type", "gold": ["Loafer"], "pred": "Slip-on", "type": "wrong_value"}
+{"id": "B00QRPM8MA", "category": "Shoes", "attribute": "Boot Style", "gold": null, "pred": "Mid", "type": "hallucination"}
+{"id": "B00OJC9VSW", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Round", "type": "wrong_value"}
+{"id": "B01GGGQXM0", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["Fishing"], "pred": null, "type": "missed"}
+{"id": "B00C2TMKY6", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pumps"], "pred": "Peep Toe", "type": "wrong_value"}
+{"id": "B00C2TMKY6", "category": "Shoes", "attribute": "Style", "gold": ["Pumps"], "pred": "Platform", "type": "wrong_value"}
+{"id": "B01FCY1HLO", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Bootie", "ankle"], "pred": null, "type": "missed"}
+{"id": "B01FCY1HLO", "category": "Shoes", "attribute": "Type", "gold": ["Bootie", "bootie"], "pred": "Ankle Bootie", "type": "wrong_value"}
+{"id": "B00D8JB2JS", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Running"], "pred": "Women's", "type": "wrong_value"}
+{"id": "B00L3LAN7A", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["fishing"], "pred": null, "type": "missed"}
+{"id": "B00L3LAN7A", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["plaid"], "pred": "Crisp Plaid", "type": "wrong_value"}
+{"id": "B00L3LAN7A", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Roll-Up Sleeves with Tab Holders", "type": "wrong_value"}
+{"id": "B0025KUKRG", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B00FATR5OK", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["Golf"], "pred": null, "type": "missed"}
+{"id": "B00FATR5OK", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo", "polo"], "pred": "Open-hem", "type": "wrong_value"}
+{"id": "B01F3E0ZW0", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "Two-way radio", "type": "hallucination"}
+{"id": "B00NWDG4XO", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Parka", "Parka Coat"], "pred": null, "type": "missed"}
+{"id": "B01CUH8BVU", "category": "Dresses", "attribute": "Length", "gold": ["Cami Dress"], "pred": null, "type": "missed"}
+{"id": "B01CUH8BVU", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Cami Dress"], "pred": null, "type": "missed"}
+{"id": "B00PSYUT7M", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Women's", "type": "hallucination"}
+{"id": "B00PSYUT7M", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Parka"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00UXPHIYI", "category": "Watches", "attribute": "Display", "gold": ["Analog", "analog"], "pred": "12-hour analog", "type": "wrong_value"}
+{"id": "B00X6E3586", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve", "Long sleeves"], "pred": "Long", "type": "wrong_value"}
+{"id": "B013PFFVF0", "category": "Dresses", "attribute": "Neckline", "gold": ["Round Neck", "Round neck"], "pred": "Round", "type": "wrong_value"}
+{"id": "B018WL8MDA", "category": "Shoes", "attribute": "Style", "gold": null, "pred": "Cozy", "type": "hallucination"}
+{"id": "B018WL8MDA", "category": "Shoes", "attribute": "Type", "gold": ["Boot", "boots", "boot"], "pred": "Cold Weather Boot", "type": "wrong_value"}
+{"id": "B00VEESI0A", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["round neck"], "pred": "R-Neck", "type": "wrong_value"}
+{"id": "B00LMECCIG", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Running Shoes", "Running Shoe"], "pred": "Running", "type": "wrong_value"}
+{"id": "B00LMECCIG", "category": "Shoes", "attribute": "Type", "gold": ["Shoes", "Shoe"], "pred": "Free", "type": "wrong_value"}
+{"id": "B00HZOM0D4", "category": "Dresses", "attribute": "Pattern", "gold": ["Floral"], "pred": "Woven tribal print", "type": "wrong_value"}
+{"id": "B013U18FIO", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Parka"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B007HIRHSG", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["Wired"], "pred": null, "type": "missed"}
+{"id": "B007HIRHSG", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["in Ear", "Earphones"], "pred": "Sleek and Portable Design", "type": "wrong_value"}
+{"id": "B0177VNZ4M", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["In-ear", "Earphone", "earbud"], "pred": null, "type": "missed"}
+{"id": "B0177VNZ4M", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Magnetic", "type": "wrong_value"}
+{"id": "B00FQ1DD3Y", "category": "Watches", "attribute": "Display", "gold": ["analog", "Analog"], "pred": null, "type": "missed"}
+{"id": "B00FQ1DD3Y", "category": "Watches", "attribute": "Watch Movement", "gold": ["quartz", "Quartz Movement"], "pred": "Japan Quartz Movement", "type": "wrong_value"}
+{"id": "B00GEXMQJK", "category": "Shoes", "attribute": "Heel Height", "gold": ["High Heel"], "pred": "7 cm", "type": "wrong_value"}
+{"id": "B00GEXMQJK", "category": "Shoes", "attribute": "Silhouette", "gold": ["Clogs", "clogs"], "pred": "Tbar", "type": "wrong_value"}
+{"id": "B003M8C5HS", "category": "Shoes", "attribute": "Heel Height", "gold": ["Flat"], "pred": "1/8\"", "type": "wrong_value"}
+{"id": "B01DA6Y7YK", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress", "maxi", "Full length", "MAXI DRESS"], "pred": null, "type": "missed"}
+{"id": "B01DA6Y7YK", "category": "Dresses", "attribute": "Neckline", "gold": ["Scoop neck", "SCOOP NECK"], "pred": "Scoop", "type": "wrong_value"}
+{"id": "B008EPW65U", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds", "in-ear"], "pred": null, "type": "missed"}
+{"id": "B00N9ZE4GO", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": "Cal.4207", "type": "wrong_value"}
+{"id": "B00N9ZE4GO", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Ladies", "type": "hallucination"}
+{"id": "B00TRYSX2M", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B01962BT7K", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Fleece Full Zip Hoodie Jacket", "hoodie"], "pred": "Full Zip Hoodie", "type": "wrong_value"}
+{"id": "B01D5191BY", "category": "Dresses", "attribute": "Length", "gold": ["Midi", "midi"], "pred": "102cm", "type": "wrong_value"}
+{"id": "B01D5191BY", "category": "Dresses", "attribute": "Pattern", "gold": ["Floral", "floral"], "pred": "Gorgeous floral print", "type": "wrong_value"}
+{"id": "B00EY7I5VG", "category": "Watches", "attribute": "Display", "gold": ["analog"], "pred": "Three-hand analog", "type": "wrong_value"}
+{"id": "B00EY7I5VG", "category": "Watches", "attribute": "Watch Movement", "gold": ["quartz movement"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B00B9J0PYC", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "scoop", "type": "hallucination"}
+{"id": "B00BV1NJ4Q", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Dress", "type": "hallucination"}
+{"id": "B00BV1NJ4Q", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz movement", "quartz movement"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B00BMCZ4CO", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["In-Ear", "in ear"], "pred": null, "type": "missed"}
+{"id": "B01DLWQ5P2", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth", "bluetooth"], "pred": "Noise Cancelling", "type": "wrong_value"}
+{"id": "B00TQQN3HQ", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement"], "pred": "Swiss quartz", "type": "wrong_value"}
+{"id": "B00QX0NUZS", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Automatic-self-wind", "type": "wrong_value"}
+{"id": "B01H6A7WL6", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Running Shoes", "running shoes", "Running Shoe", "running shoe"], "pred": "Neutral", "type": "wrong_value"}
+{"id": "B01H6A7WL6", "category": "Shoes", "attribute": "Type", "gold": ["Shoes", "shoes", "Shoe", "shoe"], "pred": "Running", "type": "wrong_value"}
+{"id": "B015WJW2LS", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement", "Quartz Movement"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B0059E05O8", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Softshell", "softshell"], "pred": "Supah Buttah", "type": "wrong_value"}
+{"id": "B0059E05O8", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Softshell Jacket", "type": "hallucination"}
+{"id": "B014LQIXU2", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Camo"], "pred": "Big Game® Camo", "type": "wrong_value"}
+{"id": "B014LQIXU2", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Accented side vents, collar taping", "type": "wrong_value"}
+{"id": "B00B4X4PG2", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Dress Shirt", "dress shirt", "Dress shirt"], "pred": null, "type": "missed"}
+{"id": "B00B4X4PG2", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve", "long sleeved", "long sleeves"], "pred": "Long", "type": "wrong_value"}
+{"id": "B01C48SSR2", "category": "Dresses", "attribute": "Neckline", "gold": ["V-neck"], "pred": null, "type": "missed"}
+{"id": "B01C48SSR2", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Sleeveless"], "pred": "Sleeves", "type": "wrong_value"}
+{"id": "B0143WB57M", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["Golf"], "pred": null, "type": "missed"}
+{"id": "B0143WB57M", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo Shirt"], "pred": "Rib-Knit collar", "type": "wrong_value"}
+{"id": "B007K5B4RG", "category": "Watches", "attribute": "Display", "gold": ["Digital", "LCD"], "pred": "<invalid>", "type": "wrong_value"}
+{"id": "B002FB7IWU", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "3.5mm headphone jack", "type": "hallucination"}
+{"id": "B00AA5HHQA", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Anorak", "type": "hallucination"}
+{"id": "B00CMO3TI2", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement"], "pred": "Swiss quartz", "type": "wrong_value"}
+{"id": "B00SLTNR0C", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Long Sleeve", "long sleeves"], "pred": "long", "type": "wrong_value"}
+{"id": "B0120PG5II", "category": "Shirts & Tops", "attribute": "Pattern", "gold": null, "pred": "A Real Warrior Never Quits", "type": "hallucination"}
+{"id": "B00RZ5GZ3E", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00ONB7E4C", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["Golf"], "pred": null, "type": "missed"}
+{"id": "B000QFGULM", "category": "Shoes", "attribute": "Type", "gold": ["Boot"], "pred": null, "type": "missed"}
+{"id": "B00PRZF3G4", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded", "hooded"], "pred": "straight", "type": "wrong_value"}
+{"id": "B00EM53SOE", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": ["Button Down"], "pred": "Button", "type": "wrong_value"}
+{"id": "B00EM53SOE", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Button Down"], "pred": "Round", "type": "wrong_value"}
+{"id": "B00EM53SOE", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Roll", "type": "wrong_value"}
+{"id": "B00Y4Q99DU", "category": "Dresses", "attribute": "Pattern", "gold": null, "pred": "Sequin", "type": "hallucination"}
+{"id": "B01CB4PM32", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": null, "type": "missed"}
+{"id": "B01CB4PM32", "category": "Watches", "attribute": "Watch Movement", "gold": ["Automatic movement"], "pred": "324 s c engine", "type": "wrong_value"}
+{"id": "B00U3QCC0W", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Two-Button Modern-Seersucker", "type": "hallucination"}
+{"id": "B000I6KUNS", "category": "Watches", "attribute": "Watch Movement", "gold": null, "pred": "Digital Quartz", "type": "hallucination"}
+{"id": "B014DQX5CG", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["Golf"], "pred": null, "type": "missed"}
+{"id": "B00CFEYXUM", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "Fashionable look with high quality Bass beat vents deliver dynamic bass", "type": "hallucination"}
+{"id": "B01GSFS2UU", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Coat", "type": "hallucination"}
+{"id": "B01DYFRP5K", "category": "Dresses", "attribute": "Pattern", "gold": null, "pred": "Denim color lace on the upper back", "type": "hallucination"}
+{"id": "B00295SAL0", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pump"], "pred": null, "type": "missed"}
+{"id": "B00295SAL0", "category": "Shoes", "attribute": "Style", "gold": ["Pump"], "pred": "Ultra-feminine, Fashion-forward", "type": "wrong_value"}
+{"id": "B00EU5SKEY", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Plaid", "plaid"], "pred": "Buffalo Plaid", "type": "wrong_value"}
+{"id": "B004Y9DVF4", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long-Sleeve"], "pred": "Long", "type": "wrong_value"}
+{"id": "B00SSBT46O", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Chukka", "chukka"], "pred": "4.5", "type": "wrong_value"}
+{"id": "B00DW1J3NE", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["V-Neck", "V-neck"], "pred": "V", "type": "wrong_value"}
+{"id": "B00DW1J3NE", "category": "Shirts & Tops", "attribute": "Shoulder Style", "gold": null, "pred": "Semi-Fitted", "type": "hallucination"}
+{"id": "B00DW1J3NE", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Long", "type": "wrong_value"}
+{"id": "B0093S7648", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "V-neck line", "type": "hallucination"}
+{"id": "B00MR1ZBKO", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Parka Coat"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B01BYX8D32", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Floral", "floral"], "pred": "Mini Floral Print", "type": "wrong_value"}
+{"id": "B01BYX8D32", "category": "Shirts & Tops", "attribute": "Shoulder Style", "gold": null, "pred": "Narrow", "type": "hallucination"}
+{"id": "B00EQEB26W", "category": "Dresses", "attribute": "Length", "gold": ["Long Dress"], "pred": "Long", "type": "wrong_value"}
+{"id": "B00EQEB26W", "category": "Dresses", "attribute": "Shoulder Style", "gold": null, "pred": "Smocked", "type": "hallucination"}
+{"id": "B005QNG88Y", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Dreamline", "type": "hallucination"}
+{"id": "B00GHO9WSY", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo"], "pred": "Two Button Neck", "type": "wrong_value"}
+{"id": "B00GHO9WSY", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": null, "type": "missed"}
+{"id": "B00DZ7CR4C", "category": "Shoes", "attribute": "Heel Height", "gold": ["Flat"], "pred": "3/4 inch", "type": "wrong_value"}
+{"id": "B00MR1JJOS", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Plaid", "plaid"], "pred": "Quilted plaid", "type": "wrong_value"}
+{"id": "B00ENEKIAG", "category": "Watches", "attribute": "Display", "gold": ["Digital"], "pred": "Date", "type": "wrong_value"}
+{"id": "B00ENEKIAG", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz"], "pred": "Miyota (Citizen Watch co., Ltd.) 2105", "type": "wrong_value"}
+{"id": "B001O2S9HE", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "Wireless", "type": "hallucination"}
+{"id": "B001O2S9HE", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["In-Ear"], "pred": "Spoke", "type": "wrong_value"}
+{"id": "B00HAS1DB0", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Button Down", "button down"], "pred": "butterfly-collar", "type": "wrong_value"}
+{"id": "B00PIVD9BI", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "3.5mm", "type": "hallucination"}
+{"id": "B00PIVD9BI", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "Flex Boom", "type": "hallucination"}
+{"id": "B00PIVD9BI", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Not specified", "type": "hallucination"}
+{"id": "B002BNMC3W", "category": "Shoes", "attribute": "Type", "gold": ["Sandal"], "pred": "Sandals", "type": "wrong_value"}
+{"id": "B01EGONN4U", "category": "Shoes", "attribute": "Toe Style", "gold": ["Round toe"], "pred": "Round", "type": "wrong_value"}
+{"id": "B00R9D31WA", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo Shirt", "Polo"], "pred": null, "type": "missed"}
+{"id": "B00R9D31WA", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": null, "pred": "Raglan", "type": "hallucination"}
+{"id": "B01BOBEG4E", "category": "Coats & Jackets", "attribute": "Style", "gold": ["with a T-shirt and flared jeans"], "pred": "Bomber", "type": "wrong_value"}
+{"id": "B01BOBEG4E", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Bomber Jacket", "Bomber"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B01CNYAQSQ", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Tank Top"], "pred": "None", "type": "wrong_value"}
+{"id": "B00JMPR9ZI", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "Quartz movement"], "pred": "Japanese Quartz", "type": "wrong_value"}
+{"id": "B00GPG85EQ", "category": "Shoes", "attribute": "Silhouette", "gold": null, "pred": "Slide", "type": "hallucination"}
+{"id": "B00GPG85EQ", "category": "Shoes", "attribute": "Type", "gold": ["Sandal", "sandal", "slide sandal"], "pred": "Sandals", "type": "wrong_value"}
+{"id": "B003YC2IS8", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Full Zip", "type": "hallucination"}
+{"id": "B003YC2IS8", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Jacket", "type": "hallucination"}
+{"id": "B0006N2P90", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["In-Ear", "Earphones", "Earbuds", "earbuds", "earphones", "in-ear"], "pred": "Bubble Gum", "type": "wrong_value"}
+{"id": "B01C99DQPK", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Dress Shirt", "dress shirt"], "pred": null, "type": "missed"}
+{"id": "B01C99DQPK", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Striped"], "pred": null, "type": "missed"}
+{"id": "B00LJOXEFY", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": ["button down"], "pred": "Button", "type": "wrong_value"}
+{"id": "B00LJOXEFY", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["button down"], "pred": "Round", "type": "wrong_value"}
+{"id": "B005PGZOLY", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz movement", "Movement:Quartz"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B00SLR901O", "category": "Watches", "attribute": "Watch Movement", "gold": null, "pred": "Luminous hands", "type": "hallucination"}
+{"id": "B00EVT9CJG", "category": "Dresses", "attribute": "Pattern", "gold": ["Stripe Dress"], "pred": "Stripe", "type": "wrong_value"}
+{"id": "B00EVT9CJG", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["3/4 Sleeve"], "pred": "3/4", "type": "wrong_value"}
+{"id": "B00QT2SB4U", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["Bluetooth Headphones", "Wireless Headphones", "wireless"], "pred": "Bluetooth", "type": "wrong_value"}
+{"id": "B00QT2SB4U", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds", "earbuds", "earphones"], "pred": "Sports", "type": "wrong_value"}
+{"id": "B00QT2SB4U", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Smart", "type": "wrong_value"}
+{"id": "B00JB8JHII", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Sleeveless"], "pred": "Sheer inset", "type": "wrong_value"}
+{"id": "B013HJQS74", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphone", "Earbuds", "earbud"], "pred": "Invisible", "type": "wrong_value"}
+{"id": "B013HJQS74", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Charging Case", "type": "wrong_value"}
+{"id": "B00474XMJQ", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["automatic", "Automatic"], "pred": "Self winding automatic chronometer co-axial movement", "type": "wrong_value"}
+{"id": "B00474XMJQ", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Ladies", "type": "hallucination"}
+{"id": "B010DCWE76", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B0024NHUD6", "category": "Watches", "attribute": "Display", "gold": ["digital", "lcd"], "pred": "<invalid>", "type": "wrong_value"}
+{"id": "B01CZV8MP6", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds"], "pred": null, "type": "missed"}
+{"id": "B01CZV8MP6", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Wireless", "type": "wrong_value"}
+{"id": "B00KL8WJP0", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo", "polo"], "pred": null, "type": "missed"}
+{"id": "B00O41OT08", "category": "Shoes", "attribute": "Heel Height", "gold": ["Stiletto"], "pred": "Platform 1.75\"", "type": "wrong_value"}
+{"id": "B00O41OT08", "category": "Shoes", "attribute": "Heel Style", "gold": ["Stiletto"], "pred": "Covered", "type": "wrong_value"}
+{"id": "B00O41OT08", "category": "Shoes", "attribute": "Silhouette", "gold": ["Stiletto", "Pump", "pump"], "pred": "Pointed", "type": "wrong_value"}
+{"id": "B00O41OT08", "category": "Shoes", "attribute": "Style", "gold": ["Stiletto", "Pump", "pump"], "pred": "Glamorous", "type": "wrong_value"}
+{"id": "B00O41OT08", "category": "Shoes", "attribute": "Toe Style", "gold": ["Pointy Toe", "pointed toe"], "pred": "Pointed", "type": "wrong_value"}
+{"id": "B00B22F0T6", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": "Verglas Hooded", "type": "wrong_value"}
+{"id": "B00B22F0T6", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Down Insulator Jacket", "down insulator jacket"], "pred": "Down Insulator", "type": "wrong_value"}
+{"id": "B01CFH8836", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": null, "type": "missed"}
+{"id": "B01CFH8836", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Poncho", "poncho"], "pred": "Rain Jacket", "type": "wrong_value"}
+{"id": "B01869FGLE", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": "Hooded Windbreaker", "type": "wrong_value"}
+{"id": "B01869FGLE", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Windbreaker"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B016KF4NJW", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds", "Earphones", "earbuds"], "pred": null, "type": "missed"}
+{"id": "B016KF4NJW", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Wireless", "type": "wrong_value"}
+{"id": "B00K0WZ1VG", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Dress Shirt", "button down collar", "Button Down"], "pred": "Classic Fit", "type": "wrong_value"}
+{"id": "B00K0WZ1VG", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve", "short sleeves"], "pred": "Short", "type": "wrong_value"}
+{"id": "B017LAEUYS", "category": "Shoes", "attribute": "Heel Style", "gold": ["Chunky Heel", "chunky heel"], "pred": "Chunky", "type": "wrong_value"}
+{"id": "B017LAEUYS", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Bootie"], "pred": "Not specified", "type": "wrong_value"}
+{"id": "B017LAEUYS", "category": "Shoes", "attribute": "Toe Style", "gold": ["Round Toe", "round toe"], "pred": "Round", "type": "wrong_value"}
+{"id": "B017LAEUYS", "category": "Shoes", "attribute": "Type", "gold": ["Bootie"], "pred": "Work Bootie", "type": "wrong_value"}
+{"id": "B00N0ZO47C", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Camo", "Camouflage"], "pred": "Neon Forest Camo", "type": "wrong_value"}
+{"id": "B00YT4QWJ6", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": "Hooded Puffer", "type": "wrong_value"}
+{"id": "B00YT4QWJ6", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Puffer"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00MY6K2I8", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["Bluetooth", "Wireless", "wireless"], "pred": "Wireless Bluetooth", "type": "wrong_value"}
+{"id": "B00MY6K2I8", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Universal", "type": "wrong_value"}
+{"id": "B00M2TT3IC", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress"], "pred": "Maxi", "type": "wrong_value"}
+{"id": "B00M2TT3IC", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "Fishtail", "type": "hallucination"}
+{"id": "B014P7Z8JQ", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Gaming", "PlayStation", "gaming headset"], "pred": null, "type": "missed"}
+{"id": "B00D1VT06A", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Tank Dress", "tank dress"], "pred": "Pleated", "type": "wrong_value"}
+{"id": "B00KMVG754", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": "Large", "type": "wrong_value"}
+{"id": "B00KMVG754", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Down Jacket"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00GNPXMDS", "category": "Shoes", "attribute": "Heel Height", "gold": ["High Heels"], "pred": "High", "type": "wrong_value"}
+{"id": "B00GNPXMDS", "category": "Shoes", "attribute": "Heel Style", "gold": ["Stiletto"], "pred": "Platform", "type": "wrong_value"}
+{"id": "B00GNPXMDS", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pumps", "Stiletto"], "pred": "Strappy", "type": "wrong_value"}
+{"id": "B00GNPXMDS", "category": "Shoes", "attribute": "Style", "gold": ["Pumps", "Stiletto"], "pred": "Sexy", "type": "wrong_value"}
+{"id": "B00GNPXMDS", "category": "Shoes", "attribute": "Type", "gold": ["Shoes"], "pred": "Pumps", "type": "wrong_value"}
+{"id": "B01BY44E66", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphones", "Earbuds", "earbuds"], "pred": null, "type": "missed"}
+{"id": "B01BY44E66", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Wired", "type": "wrong_value"}
+{"id": "B00T72KOXK", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Split", "type": "wrong_value"}
+{"id": "B01FAKAW48", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Running Shoes"], "pred": "Light-Weight Sports Running Shoes", "type": "wrong_value"}
+{"id": "B01FAKAW48", "category": "Shoes", "attribute": "Type", "gold": ["Shoes"], "pred": "Toddler", "type": "wrong_value"}
+{"id": "B00519WNBO", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "True Stereo Twin Speaker", "type": "hallucination"}
+{"id": "B00519WNBO", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "Underchin Bow", "type": "hallucination"}
+{"id": "B014HQMHDA", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Grinding On Edges And Sleeves", "type": "wrong_value"}
+{"id": "B00O27NA9U", "category": "Dresses", "attribute": "Neckline", "gold": ["Scoop neckline"], "pred": "Scoop", "type": "wrong_value"}
+{"id": "B00O27NA9U", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Cap Sleeve", "Cap sleeves"], "pred": "Cap", "type": "wrong_value"}
+{"id": "B0169GJ0WC", "category": "Shoes", "attribute": "Type", "gold": ["Shoe"], "pred": "Men", "type": "wrong_value"}
+{"id": "B00WBH9VCI", "category": "Shoes", "attribute": "Heel Style", "gold": ["block heel"], "pred": "Stacked block", "type": "wrong_value"}
+{"id": "B00WBH9VCI", "category": "Shoes", "attribute": "Type", "gold": ["Boot", "bootie", "boot"], "pred": "Ankle bootie", "type": "wrong_value"}
+{"id": "B0066LXR16", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphones", "Earbuds", "earbuds"], "pred": null, "type": "missed"}
+{"id": "B0066LXR16", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Wired", "type": "wrong_value"}
+{"id": "B00IOA7A74", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Running Shoe", "running shoe"], "pred": "Running", "type": "wrong_value"}
+{"id": "B00IOA7A74", "category": "Shoes", "attribute": "Type", "gold": ["Shoe", "shoe"], "pred": "Kids", "type": "wrong_value"}
+{"id": "B01GPFVJ3A", "category": "Shoes", "attribute": "Heel Height", "gold": ["flats"], "pred": null, "type": "missed"}
+{"id": "B01GPFVJ3A", "category": "Shoes", "attribute": "Style", "gold": ["casual"], "pred": "leather", "type": "wrong_value"}
+{"id": "B00LURIW48", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Swiss-automatic", "type": "wrong_value"}
+{"id": "B00NL7NSSU", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz Movement"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B003SOEX7Q", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Coats & Jackets", "type": "hallucination"}
+{"id": "B002JPK2CK", "category": "Watches", "attribute": "Display", "gold": null, "pred": "<invalid>", "type": "hallucination"}
+{"id": "B00BCFWDC0", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": ["Button-down collar"], "pred": "Button-down", "type": "wrong_value"}
+{"id": "B00BCFWDC0", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Button-down collar"], "pred": "Button-down", "type": "wrong_value"}
+{"id": "B00R7QFD3O", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress", "Maxi dress"], "pred": "Maxi", "type": "wrong_value"}
+{"id": "B019KQFX6K", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": "Classic", "type": "wrong_value"}
+{"id": "B019KQFX6K", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Parka"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B01BTBZESQ", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Duffle Trench Coat", "type": "hallucination"}
+{"id": "B01BTBZESQ", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Trench Coat"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00QU3G5YQ", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Fleece Jacket", "fleece jacket"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B005GRQLRI", "category": "Dresses", "attribute": "Shoulder Style", "gold": null, "pred": "Cut Out", "type": "hallucination"}
+{"id": "B00Q2MJT8O", "category": "Watches", "attribute": "Display", "gold": ["Analog", "analog"], "pred": "Three-hand analog", "type": "wrong_value"}
+{"id": "B00Q2MJT8O", "category": "Watches", "attribute": "Watch Movement", "gold": ["quartz movement"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B00H7VH012", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "Children Aviation", "type": "hallucination"}
+{"id": "B00ODC9KJ8", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["In-Ear", "Earbuds", "earphones", "Earphones", "earphone", "earbuds", "in ear", "in Ear"], "pred": null, "type": "missed"}
+{"id": "B00H07X9MM", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["Golf"], "pred": null, "type": "missed"}
+{"id": "B00H07X9MM", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": null, "pred": "Button", "type": "hallucination"}
+{"id": "B00H07X9MM", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo"], "pred": "Round", "type": "wrong_value"}
+{"id": "B002UKQ0WU", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Flannel Jacket"], "pred": "Juniors", "type": "wrong_value"}
+{"id": "B00K92JHX0", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "GMT Automatic (self-winding) movement", "type": "wrong_value"}
+{"id": "B00K92JHX0", "category": "Watches", "attribute": "Watch Movement", "gold": ["Mechanical"], "pred": "GMT Automatic (self-winding) movement", "type": "wrong_value"}
+{"id": "B00HV03GE4", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Wireless", "type": "wrong_value"}
+{"id": "B00PW1WSI4", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Henley"], "pred": null, "type": "missed"}
+{"id": "B00PW1WSI4", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00GC6C1O4", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Soccer"], "pred": "Turf", "type": "wrong_value"}
+{"id": "B00GC6C1O4", "category": "Shoes", "attribute": "Type", "gold": ["Boots"], "pred": "Cleats", "type": "wrong_value"}
+{"id": "B00NG3XHDK", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Camo", "camo"], "pred": "Waterfowl camo", "type": "wrong_value"}
+{"id": "B00NG3XHDK", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": "Hooded Parka", "type": "wrong_value"}
+{"id": "B00NG3XHDK", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Parka"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B015HNKKT0", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Tank Top"], "pred": "None", "type": "wrong_value"}
+{"id": "B01HJAPNHI", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["Bluetooth Headset", "Wireless Headphones"], "pred": "Wireless", "type": "wrong_value"}
+{"id": "B00R2J6YQQ", "category": "Dresses", "attribute": "Length", "gold": ["Midi"], "pred": "Above Knee", "type": "wrong_value"}
+{"id": "B00R2J6YQQ", "category": "Dresses", "attribute": "Neckline", "gold": ["Turtleneck"], "pred": null, "type": "missed"}
+{"id": "B00JWURRS2", "category": "Dresses", "attribute": "Neckline", "gold": ["Strapless"], "pred": null, "type": "missed"}
+{"id": "B00OKAHYHS", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Parka"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00B8HYVXG", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Modern, Geometrically Inspired", "type": "hallucination"}
+{"id": "B01H1QKDMA", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds", "Ear Buds", "in-Ear", "Earphones", "Earphone", "earbud", "in ear", "earphone", "earphones"], "pred": null, "type": "missed"}
+{"id": "B00P8PZBMO", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": "With date display", "type": "wrong_value"}
+{"id": "B00P8PZBMO", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement"], "pred": "Imported quartz movement", "type": "wrong_value"}
+{"id": "B005KTOMIW", "category": "Watches", "attribute": "Watch Movement", "gold": null, "pred": "Mechanical", "type": "hallucination"}
+{"id": "B00E6EONYU", "category": "Shoes", "attribute": "Silhouette", "gold": null, "pred": "Thunderbird", "type": "hallucination"}
+{"id": "B003Z0WU96", "category": "Shoes", "attribute": "Type", "gold": ["Shoe", "shoe"], "pred": "Skate Shoe", "type": "wrong_value"}
+{"id": "B00CPSCEQI", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress"], "pred": null, "type": "missed"}
+{"id": "B00C40TKQO", "category": "Shoes", "attribute": "Style", "gold": ["Converse"], "pred": "Unisex Chuck Taylor All Star Ox", "type": "wrong_value"}
+{"id": "B019XL2F36", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": null, "pred": "Crewneck", "type": "hallucination"}
+{"id": "B019XL2F36", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Crewneck"], "pred": "Joker", "type": "wrong_value"}
+{"id": "B019XL2F36", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00MCWFTIM", "category": "Dresses", "attribute": "Length", "gold": null, "pred": "Long-sleeve", "type": "hallucination"}
+{"id": "B00MCWFTIM", "category": "Dresses", "attribute": "Neckline", "gold": null, "pred": "Relaxed", "type": "hallucination"}
+{"id": "B00X9UO71Q", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "Sport", "type": "hallucination"}
+{"id": "B00X9UO71Q", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth", "bluetooth"], "pred": "Neckband", "type": "wrong_value"}
+{"id": "B00B3W935M", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress", "maxi"], "pred": "above the ankle", "type": "wrong_value"}
+{"id": "B00B3W935M", "category": "Dresses", "attribute": "Neckline", "gold": ["Surplice neckline"], "pred": "surplice", "type": "wrong_value"}
+{"id": "B00B3W935M", "category": "Dresses", "attribute": "Pattern", "gold": ["Paisley", "paisley"], "pred": "paisley border print", "type": "wrong_value"}
+{"id": "B00BGLIMFW", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Coats & Jackets", "type": "hallucination"}
+{"id": "B00FM08MGM", "category": "Shoes", "attribute": "Silhouette", "gold": ["Oxfords"], "pred": "Men's Classic Lace up Oxfords", "type": "wrong_value"}
+{"id": "B00FM08MGM", "category": "Shoes", "attribute": "Type", "gold": ["Shoes"], "pred": "Dress Shoes", "type": "wrong_value"}
+{"id": "B00M9XHUCC", "category": "Shoes", "attribute": "Style", "gold": ["Wingtip"], "pred": "Platform", "type": "wrong_value"}
+{"id": "B00M9XHUCC", "category": "Shoes", "attribute": "Type", "gold": null, "pred": "Shoes", "type": "hallucination"}
+{"id": "B00GRRCVHA", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Camouflage"], "pred": null, "type": "missed"}
+{"id": "B00PRKX25I", "category": "Shoes", "attribute": "Heel Style", "gold": ["chunky heel"], "pred": "Slingback", "type": "wrong_value"}
+{"id": "B00PRKX25I", "category": "Shoes", "attribute": "Toe Style", "gold": null, "pred": "Square", "type": "hallucination"}
+{"id": "B007RZVJTM", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Battery Powered Heated", "type": "hallucination"}
+{"id": "B00H5HNMGK", "category": "Dresses", "attribute": "Pattern", "gold": null, "pred": "Illusion", "type": "hallucination"}
+{"id": "B00FN2QWS4", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Bomber", "type": "hallucination"}
+{"id": "B00FN2QWS4", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Bomber Jacket"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00A7MFYZM", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo", "polo"], "pred": null, "type": "missed"}
+{"id": "B00A7MFYZM", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B01BW7HLEW", "category": "Shoes", "attribute": "Style", "gold": ["Pump"], "pred": null, "type": "missed"}
+{"id": "B018TO7SRQ", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Gaming Headset", "Playstation"], "pred": null, "type": "missed"}
+{"id": "B0161OOB6M", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": null, "pred": "Lacoste Henley", "type": "hallucination"}
+{"id": "B0161OOB6M", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Henley"], "pred": "Round", "type": "wrong_value"}
+{"id": "B00G2F959E", "category": "Shoes", "attribute": "Type", "gold": ["Shoes"], "pred": "Basketball", "type": "wrong_value"}
+{"id": "B00EU883NE", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Long", "type": "wrong_value"}
+{"id": "B00DYRQD8E", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Puffer"], "pred": "Coats & Jackets", "type": "wrong_value"}
+{"id": "B00YXJVUTE", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": null, "type": "missed"}
+{"id": "B01CRKH9JA", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Running Shoe"], "pred": "Running", "type": "wrong_value"}
+{"id": "B01CRKH9JA", "category": "Shoes", "attribute": "Type", "gold": ["Shoe"], "pred": "Women's", "type": "wrong_value"}
+{"id": "B00DRUYIK8", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Trench", "type": "hallucination"}
+{"id": "B00DRUYIK8", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Trench", "Trench Coat"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00178LVXY", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": null, "type": "missed"}
+{"id": "B00178LVXY", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": null, "type": "missed"}
+{"id": "B01AT6HGZG", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": "Classic anorak", "type": "wrong_value"}
+{"id": "B01AT6HGZG", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Anorak", "anorak"], "pred": "Hooded Anorak", "type": "wrong_value"}
+{"id": "B00178494W", "category": "Watches", "attribute": "Display", "gold": ["analog"], "pred": "Three-hand analog", "type": "wrong_value"}
+{"id": "B00178494W", "category": "Watches", "attribute": "Watch Movement", "gold": ["quartz movement"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B0130XMBL4", "category": "Dresses", "attribute": "Neckline", "gold": ["Scoop Neck", "scoop neck"], "pred": "Scoop", "type": "wrong_value"}
+{"id": "B0130XMBL4", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Short Sleeve", "Short sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00GEZQ8GA", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds", "EARPHONES"], "pred": null, "type": "missed"}
+{"id": "B00GEZQ8GA", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Wired", "type": "hallucination"}
+{"id": "B004YJ6UUW", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo", "Polo With 6-Button Placket, Rib Collar"], "pred": null, "type": "missed"}
+{"id": "B004YJ6UUW", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B009I3XOEO", "category": "Shirts & Tops", "attribute": "Pattern", "gold": null, "pred": "Dwight Guitar", "type": "hallucination"}
+{"id": "B00CRHEXMU", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": ["Button-up"], "pred": "Button closure", "type": "wrong_value"}
+{"id": "B00JY373UE", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pump"], "pred": null, "type": "missed"}
+{"id": "B00JY373UE", "category": "Shoes", "attribute": "Style", "gold": ["Pump"], "pred": null, "type": "missed"}
+{"id": "B01C4CWS5Q", "category": "Dresses", "attribute": "Neckline", "gold": ["V-neckline"], "pred": "Deep V", "type": "wrong_value"}
+{"id": "B00L9IC7S0", "category": "Shoes", "attribute": "Silhouette", "gold": null, "pred": "Open toe sandal", "type": "hallucination"}
+{"id": "B00524KAOA", "category": "Shoes", "attribute": "Boot Style", "gold": null, "pred": "Saddle", "type": "hallucination"}
+{"id": "B00NTYDSN0", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": null, "type": "missed"}
+{"id": "B00IO50U94", "category": "Dresses", "attribute": "Length", "gold": ["Mini"], "pred": "32\"", "type": "wrong_value"}
+{"id": "B00IOSCV0C", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Camo", "CAMO"], "pred": "Camo Spider-Man", "type": "wrong_value"}
+{"id": "B00SA54QMU", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["stripe print"], "pred": "Chic stripe print", "type": "wrong_value"}
+{"id": "B007HN7A1A", "category": "Watches", "attribute": "Watch Movement", "gold": null, "pred": "Nonstandard Battery", "type": "hallucination"}
+{"id": "B011DPGTT6", "category": "Dresses", "attribute": "Neckline", "gold": ["bateau neck"], "pred": "Scuba bateau", "type": "wrong_value"}
+{"id": "B011DPGTT6", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["3/4 Sleeve", "three quarter sleeve"], "pred": "Three quarter", "type": "wrong_value"}
+{"id": "B00OHY6DG0", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Water-Resistant Insulated", "type": "hallucination"}
+{"id": "B009TC0YV0", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": null, "pred": "Open collar", "type": "hallucination"}
+{"id": "B009TC0YV0", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Traditional, relaxed", "type": "wrong_value"}
+{"id": "B00BBS613A", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Polo Shirt"], "pred": "no-roll", "type": "wrong_value"}
+{"id": "B00BBS613A", "category": "Shirts & Tops", "attribute": "Shoulder Style", "gold": null, "pred": "set-in", "type": "hallucination"}
+{"id": "B00EE0Y4DQ", "category": "Dresses", "attribute": "Length", "gold": ["maxi", "maxi dress"], "pred": "57 inch", "type": "wrong_value"}
+{"id": "B00EE0Y4DQ", "category": "Dresses", "attribute": "Pattern", "gold": null, "pred": "Printed", "type": "hallucination"}
+{"id": "B00EE0Y4DQ", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "Double slits", "type": "hallucination"}
+{"id": "B00FRE4JLA", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": null, "type": "missed"}
+{"id": "B000WIEYVQ", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00GYI0JG2", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": null, "pred": "Pull-over", "type": "hallucination"}
+{"id": "B00GYI0JG2", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00BMIZ7NE", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["Golf", "golf"], "pred": null, "type": "missed"}
+{"id": "B00BMIZ7NE", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Stripe", "striped", "stripe", "Striped"], "pred": "Bar Stripe", "type": "wrong_value"}
+{"id": "B00Z9QQQAS", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": null, "type": "missed"}
+{"id": "B00O58IE6A", "category": "Shoes", "attribute": "Style", "gold": ["casual"], "pred": "Cute", "type": "wrong_value"}
+{"id": "B00O58IE6A", "category": "Shoes", "attribute": "Type", "gold": ["sneaker"], "pred": "Sneakers", "type": "wrong_value"}
+{"id": "B00OHHNC7A", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Camouflage"], "pred": null, "type": "missed"}
+{"id": "B00OHHNC7A", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": "Mens Waterproof Hooded Lightweight Outdoor PVC Rain Jacket", "type": "wrong_value"}
+{"id": "B000CMS5B2", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "<invalid>", "type": "hallucination"}
+{"id": "B009VDSJMS", "category": "Dresses", "attribute": "Neckline", "gold": ["Scoop-Neck"], "pred": "Scoop", "type": "wrong_value"}
+{"id": "B009VDSJMS", "category": "Dresses", "attribute": "Shoulder Style", "gold": null, "pred": "Lace crochet", "type": "hallucination"}
+{"id": "B002W2ETLU", "category": "Watches", "attribute": "Display", "gold": ["analog"], "pred": "Dual 3 hand", "type": "wrong_value"}
+{"id": "B002W2ETLU", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "Quartz movement"], "pred": "Japanese Quartz", "type": "wrong_value"}
+{"id": "B00E0IXBCC", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": "Bubble", "type": "wrong_value"}
+{"id": "B00E0IXBCC", "category": "Coats & Jackets", "attribute": "Type", "gold": ["puffer"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00PV045U0", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Extra-long", "type": "hallucination"}
+{"id": "B00PV045U0", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Parka", "parka"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00JVQ8RZ4", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz"], "pred": "Japanese Quartz", "type": "wrong_value"}
+{"id": "B00RCNH57E", "category": "Shirts & Tops", "attribute": "Neckline", "gold": null, "pred": "Vans Men's Classic Logo Skateboarding T-Shirt-Navy/Green-Large", "type": "hallucination"}
+{"id": "B0108MSUU6", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "Apple, Android, Samsung", "type": "hallucination"}
+{"id": "B01FFL2E70", "category": "Dresses", "attribute": "Pattern", "gold": ["Floral"], "pred": null, "type": "missed"}
+{"id": "B010MTC9HK", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve", "Short Sleeved"], "pred": "Short Sleeved Shirt", "type": "wrong_value"}
+{"id": "B00MXS79Z6", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Hooded"], "pred": "Little Girl", "type": "wrong_value"}
+{"id": "B00MXS79Z6", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Puffer"], "pred": "Hooded Puffer Coat", "type": "wrong_value"}
+{"id": "B00022OZWA", "category": "Shoes", "attribute": "Pattern", "gold": null, "pred": "Pink", "type": "hallucination"}
+{"id": "B00022OZWA", "category": "Shoes", "attribute": "Type", "gold": ["Boot"], "pred": "Little", "type": "wrong_value"}
+{"id": "B00CVT5NVY", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["hawaiian Shirt", "Button down", "Point Collar"], "pred": null, "type": "missed"}
+{"id": "B00CVT5NVY", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short sleeve", "SHORT SLEEVES"], "pred": "Short", "type": "wrong_value"}
+{"id": "B004I5D2HQ", "category": "Shoes", "attribute": "Style", "gold": ["casual"], "pred": "Ballerina", "type": "wrong_value"}
+{"id": "B004I5D2HQ", "category": "Shoes", "attribute": "Type", "gold": ["shoe", "shoes"], "pred": "Flat", "type": "wrong_value"}
+{"id": "B00L40RTPE", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": null, "pred": "V-Neck", "type": "hallucination"}
+{"id": "B00L40RTPE", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Tank Top", "tank top", "Tank top"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00DZKRNAM", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Stripe"], "pred": "Blanket Stripe", "type": "wrong_value"}
+{"id": "B00H1BRMRU", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Parka Jacket"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B0058YVT6C", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Denim Jacket", "denim jacket"], "pred": "Relaxed", "type": "wrong_value"}
+{"id": "B014QKABDA", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Denim Jacket", "over a basic tee and jeans", "casual", "denim jacket"], "pred": "Light weight Thin denim jacket, smart causal contrast color full lined.", "type": "wrong_value"}
+{"id": "B018AXJC2K", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Softshell", "softshell"], "pred": null, "type": "missed"}
+{"id": "B018AXJC2K", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Jacket", "type": "hallucination"}
+{"id": "B00HUUY9UA", "category": "Shoes", "attribute": "Pattern", "gold": null, "pred": "Silver", "type": "hallucination"}
+{"id": "B001GUNJPG", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["In Ear"], "pred": null, "type": "missed"}
+{"id": "B01AJ8O0TY", "category": "Dresses", "attribute": "Neckline", "gold": ["Neckline :Round"], "pred": "Round Neck", "type": "wrong_value"}
+{"id": "B00428N9N6", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "In-line", "type": "hallucination"}
+{"id": "B01B26NNYA", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds", "earbuds", "earbud"], "pred": null, "type": "missed"}
+{"id": "B00HQ1X4Y0", "category": "Shoes", "attribute": "Type", "gold": ["Shoe"], "pred": "Skate Shoe", "type": "wrong_value"}
+{"id": "B0060JO1K0", "category": "Watches", "attribute": "Display", "gold": ["Digital"], "pred": null, "type": "missed"}
+{"id": "B0060JO1K0", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Orange", "type": "hallucination"}
+{"id": "B0187371QM", "category": "Dresses", "attribute": "Length", "gold": ["Mini"], "pred": "45cm/17.55", "type": "wrong_value"}
+{"id": "B006ZQFAE4", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00HFT6832", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "Deep V", "type": "hallucination"}
+{"id": "B00Q4ISD7E", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Charging cable", "type": "wrong_value"}
+{"id": "B00WH2QCEW", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": "3-Hand Analog", "type": "wrong_value"}
+{"id": "B00SA551LA", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["stripe print"], "pred": "Chic stripe print", "type": "wrong_value"}
+{"id": "B00DH3O44U", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Track Jacket"], "pred": "Knit", "type": "wrong_value"}
+{"id": "B00TIX1TTQ", "category": "Dresses", "attribute": "Neckline", "gold": ["High Neck"], "pred": "High", "type": "wrong_value"}
+{"id": "B00C51HVAY", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["EarPhone", "Ear bud"], "pred": null, "type": "missed"}
+{"id": "B00JFG74UE", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["scoop neck", "Scoop Neck"], "pred": "Scoop", "type": "wrong_value"}
+{"id": "B00JFG74UE", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Tank Top", "Tank"], "pred": "Racerback", "type": "wrong_value"}
+{"id": "B00KWF99QY", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "Wireless", "type": "hallucination"}
+{"id": "B00KWF99QY", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Bluetooth", "type": "hallucination"}
+{"id": "B0105SHUCW", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short-Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B0038P49G0", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "3.5 mm", "type": "hallucination"}
+{"id": "B00BMJ1IZY", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["Golf", "golf"], "pred": null, "type": "missed"}
+{"id": "B00BMJ1IZY", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Stripe", "striped", "stripe", "Striped"], "pred": "Bar Stripe", "type": "wrong_value"}
+{"id": "B00DTRK8AI", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Camouflage", "camouflage", "Camo"], "pred": "woodland camouflage", "type": "wrong_value"}
+{"id": "B00G03HSQU", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Running Shoes"], "pred": "Running", "type": "wrong_value"}
+{"id": "B00G03HSQU", "category": "Shoes", "attribute": "Type", "gold": ["Shoes"], "pred": "Air Max LTD", "type": "wrong_value"}
+{"id": "B000MRARHC", "category": "Shoes", "attribute": "Shaft Height", "gold": null, "pred": "N/A", "type": "hallucination"}
+{"id": "B000MRARHC", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pump"], "pred": "Dainty", "type": "wrong_value"}
+{"id": "B000MRARHC", "category": "Shoes", "attribute": "Style", "gold": ["Pump"], "pred": "Vintage", "type": "wrong_value"}
+{"id": "B00CXZED6M", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "Optics Inspired", "type": "hallucination"}
+{"id": "B00OVUYDCQ", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": "Luminous Arabic numerals and index markers", "type": "wrong_value"}
+{"id": "B00OVUYDCQ", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": "Automatic self-winding", "type": "wrong_value"}
+{"id": "B00Q3W6MM4", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Notch-Lapel Sportcoat", "type": "hallucination"}
+{"id": "B0045DK0S0", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Halloween", "type": "hallucination"}
+{"id": "B0045DK0S0", "category": "Watches", "attribute": "Watch Movement", "gold": null, "pred": "Limited release of 500", "type": "hallucination"}
+{"id": "B00M21P2SA", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "3.5 mm", "type": "hallucination"}
+{"id": "B0195JKXKS", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["running shoe"], "pred": "Running", "type": "wrong_value"}
+{"id": "B003HF7P0I", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["striped"], "pred": null, "type": "missed"}
+{"id": "B019DLF5EC", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Training Shoe"], "pred": "Training", "type": "wrong_value"}
+{"id": "B019DLF5EC", "category": "Shoes", "attribute": "Type", "gold": ["Shoe", "shoes"], "pred": "Women's", "type": "wrong_value"}
+{"id": "B013YCX06Q", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["EARPHONE", "In-ear", "Earphone", "Earbud", "earbud", "in-ear"], "pred": null, "type": "missed"}
+{"id": "B00BYFPEN8", "category": "Shoes", "attribute": "Heel Height", "gold": ["Flats"], "pred": "Kitten", "type": "wrong_value"}
+{"id": "B00BYFPEN8", "category": "Shoes", "attribute": "Silhouette", "gold": ["Ballet"], "pred": "Flats", "type": "wrong_value"}
+{"id": "B0152U1ZHY", "category": "Dresses", "attribute": "Pattern", "gold": ["floral"], "pred": "Shiny floral jacquard", "type": "wrong_value"}
+{"id": "B00IUFJ65C", "category": "Dresses", "attribute": "Shoulder Style", "gold": null, "pred": "From Shoulder", "type": "hallucination"}
+{"id": "B01CVEQZ74", "category": "Shoes", "attribute": "Type", "gold": ["Shoe", "shoe", "shoes"], "pred": "Running", "type": "wrong_value"}
+{"id": "B00MSJT1HO", "category": "Watches", "attribute": "Display", "gold": null, "pred": "Touch Screen", "type": "hallucination"}
+{"id": "B001VGT3BE", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Wireless", "type": "hallucination"}
+{"id": "B015BLLM5O", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds"], "pred": null, "type": "missed"}
+{"id": "B015BLLM5O", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B017NIX0V2", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Casual", "Cotton Coat Stand Collar Military Windbreaker Jacket", "daily wear"], "pred": "Fashion & Classic & Military Style", "type": "wrong_value"}
+{"id": "B017NIX0V2", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Windbreaker", "Windbreakers"], "pred": "Lightweight Jackets/Windbreakers", "type": "wrong_value"}
+{"id": "B01D639VG6", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Striped"], "pred": "Stripped", "type": "wrong_value"}
+{"id": "B019226S9S", "category": "Dresses", "attribute": "Length", "gold": ["Short Chunky Venice Lace Sleeveless Dress", "short dress"], "pred": null, "type": "missed"}
+{"id": "B00BWZ8A72", "category": "Shoes", "attribute": "Boot Style", "gold": null, "pred": "Pump", "type": "hallucination"}
+{"id": "B00CTKHXEK", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B01CGWYY74", "category": "Dresses", "attribute": "Neckline", "gold": ["Halter"], "pred": "Crew neck", "type": "wrong_value"}
+{"id": "B00ZIJN1JU", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Puffer"], "pred": "Puffer Coat", "type": "wrong_value"}
+{"id": "B00JJIV1CU", "category": "Dresses", "attribute": "Length", "gold": ["Long Dress", "Maxi"], "pred": "132cm/51.97\"; 136cm/53.55\"", "type": "wrong_value"}
+{"id": "B01593UEP8", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Coats & Jackets", "type": "hallucination"}
+{"id": "B00XHLB06W", "category": "Watches", "attribute": "Style", "gold": null, "pred": "None mentioned", "type": "hallucination"}
+{"id": "B009A8THMU", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "In-Ear", "type": "hallucination"}
+{"id": "B009A8THMU", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["In-Ear", "Earphones", "In Ear", "ear bud"], "pred": "Noise Isolating", "type": "wrong_value"}
+{"id": "B00I6CIPDS", "category": "Watches", "attribute": "Watch Movement", "gold": ["Automatic Watch", "Automatic movement"], "pred": "Accutron", "type": "wrong_value"}
+{"id": "B00KXIDRT0", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Bold and Sturdy", "type": "hallucination"}
+{"id": "B00KXIDRT0", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement"], "pred": "Swiss-quartz", "type": "wrong_value"}
+{"id": "B0183IWJ4U", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "AUTOMATIC", "automatic"], "pred": "Japanese automatic", "type": "wrong_value"}
+{"id": "B0183IWJ4U", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Vintage inspired", "type": "hallucination"}
+{"id": "B00VAY3EK8", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B015E4ZYNE", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Softshell", "soft shell", "Soft shell"], "pred": "Concealed Carry", "type": "wrong_value"}
+{"id": "B015E4ZYNE", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Jacket", "type": "hallucination"}
+{"id": "B009IUHIKI", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["walking"], "pred": null, "type": "missed"}
+{"id": "B009IUHIKI", "category": "Shoes", "attribute": "Type", "gold": ["Sandal"], "pred": "Slippers", "type": "wrong_value"}
+{"id": "B00K1H0MGY", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B01F74I5DC", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": null, "type": "missed"}
+{"id": "B00GWEPYA4", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Single Side Ear Hook", "type": "hallucination"}
+{"id": "B005N2JMDG", "category": "Watches", "attribute": "Mechanical Movement", "gold": null, "pred": "17 Jewels Mechanical Movement", "type": "hallucination"}
+{"id": "B005N2JMDG", "category": "Watches", "attribute": "Style", "gold": ["Pocket Watch"], "pred": "Gold-Plated Open Face", "type": "wrong_value"}
+{"id": "B005N2JMDG", "category": "Watches", "attribute": "Watch Movement", "gold": ["Mechanical"], "pred": "Skeleton Dial", "type": "wrong_value"}
+{"id": "B00BKTGXGU", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Gold Plated Case and Bracelet", "type": "hallucination"}
+{"id": "B00X3F415O", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Plaid", "plaid"], "pred": "Solid jacket with tonal plaid color blocking detail across chest and arms. Pop color piping detail", "type": "wrong_value"}
+{"id": "B00X3F415O", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Puffer", "puffer"], "pred": "Puffer Coat", "type": "wrong_value"}
+{"id": "B00PDHBI0Q", "category": "Dresses", "attribute": "Length", "gold": ["Short-Sleeve Tutu Dress", "short-sleeve dress"], "pred": null, "type": "missed"}
+{"id": "B00PDHBI0Q", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Short-Sleeve", "short-sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B009RXUMCM", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "<invalid>", "type": "hallucination"}
+{"id": "B01GX4TPUC", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Off Shoulder", "type": "wrong_value"}
+{"id": "B00591B040", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Motorcycle Jacket"], "pred": "Motorcycle", "type": "wrong_value"}
+{"id": "B00591B040", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Motorcycle"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B011JK2JAS", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Chukka"], "pred": null, "type": "missed"}
+{"id": "B011JK2JAS", "category": "Shoes", "attribute": "Style", "gold": ["Vans"], "pred": "Chukka", "type": "wrong_value"}
+{"id": "B00NY7FJMA", "category": "Dresses", "attribute": "Length", "gold": ["Short-Sleeve Dress"], "pred": null, "type": "missed"}
+{"id": "B00NY7FJMA", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Short-Sleeve"], "pred": "raglan", "type": "wrong_value"}
+{"id": "B018RU7DUO", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "funky", "type": "hallucination"}
+{"id": "B018RU7DUO", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "snowboard jacket", "type": "hallucination"}
+{"id": "B00TDM37P6", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Traditional", "type": "hallucination"}
+{"id": "B00TDM37P6", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Jacket", "type": "hallucination"}
+{"id": "B00006JPRP", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "Stereo line neckband", "type": "hallucination"}
+{"id": "B00LH90ZXK", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": null, "pred": "Slide", "type": "hallucination"}
+{"id": "B01BBCT9S4", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["O Neck"], "pred": "O", "type": "wrong_value"}
+{"id": "B01BBCT9S4", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00IGEHYFQ", "category": "Dresses", "attribute": "Length", "gold": ["Full Length", "long", "full length"], "pred": "Full", "type": "wrong_value"}
+{"id": "B00IGEHYFQ", "category": "Dresses", "attribute": "Neckline", "gold": ["V Neckline", "V-neck", "V-neckline"], "pred": "V", "type": "wrong_value"}
+{"id": "B00KXP8RG6", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Henley"], "pred": "Split", "type": "wrong_value"}
+{"id": "B00KXP8RG6", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00DAALI9O", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": null, "type": "missed"}
+{"id": "B00DAALI9O", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": "Self-winding Mechanical", "type": "wrong_value"}
+{"id": "B00DAALI9O", "category": "Watches", "attribute": "Watch Movement", "gold": ["Mechanical", "mechanical"], "pred": "Automatic", "type": "wrong_value"}
+{"id": "B004QA7SWS", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pump"], "pred": null, "type": "missed"}
+{"id": "B004QA7SWS", "category": "Shoes", "attribute": "Style", "gold": ["Pump"], "pred": null, "type": "missed"}
+{"id": "B011Q0RO92", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "Mesh", "type": "hallucination"}
+{"id": "B00DOT04KK", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B00G35EP52", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": ["Button Front"], "pred": "Button", "type": "wrong_value"}
+{"id": "B00A6SG4EC", "category": "Dresses", "attribute": "Length", "gold": ["Long", "Maxi Dress"], "pred": "just below the ankle", "type": "wrong_value"}
+{"id": "B01DWS7ADG", "category": "Shoes", "attribute": "Heel Height", "gold": ["Flats"], "pred": null, "type": "missed"}
+{"id": "B01DWS7ADG", "category": "Shoes", "attribute": "Pattern", "gold": ["Leopard Print", "Leopard"], "pred": "Jeweled Leopard Print", "type": "wrong_value"}
+{"id": "B013RLLXCC", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Leather Jacket"], "pred": "Moto-inspired", "type": "wrong_value"}
+{"id": "B013RLLXCC", "category": "Coats & Jackets", "attribute": "Type", "gold": ["moto"], "pred": "Leather", "type": "wrong_value"}
+{"id": "B000XF05IO", "category": "Shoes", "attribute": "Silhouette", "gold": ["Oxford"], "pred": null, "type": "missed"}
+{"id": "B007BL6GVS", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Ankle boot"], "pred": null, "type": "missed"}
+{"id": "B007BL6GVS", "category": "Shoes", "attribute": "Type", "gold": ["boot", "Boots"], "pred": "Ankle", "type": "wrong_value"}
+{"id": "B0094U9H5G", "category": "Coats & Jackets", "attribute": "Pattern", "gold": null, "pred": "cable knit patterned sweater yarn", "type": "hallucination"}
+{"id": "B01ELN7S4W", "category": "Dresses", "attribute": "Neckline", "gold": null, "pred": "Black Lace", "type": "hallucination"}
+{"id": "B005BQQRN2", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": null, "pred": "Skechers D'Lites", "type": "hallucination"}
+{"id": "B005BQQRN2", "category": "Shoes", "attribute": "Style", "gold": null, "pred": "Sugarcoat", "type": "hallucination"}
+{"id": "B01CDYODFS", "category": "Coats & Jackets", "attribute": "Style", "gold": ["everyday"], "pred": "Insulated", "type": "wrong_value"}
+{"id": "B01CDYODFS", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Coat", "type": "hallucination"}
+{"id": "B00D2C1LPG", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["Wireless"], "pred": "<invalid>", "type": "wrong_value"}
+{"id": "B00DDCIVZI", "category": "Shirts & Tops", "attribute": "Neckline", "gold": null, "pred": "Fuller", "type": "hallucination"}
+{"id": "B00DDCIVZI", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": null, "pred": "Slit", "type": "hallucination"}
+{"id": "B012Y2G5MI", "category": "Dresses", "attribute": "Pattern", "gold": ["Floral"], "pred": null, "type": "missed"}
+{"id": "B00KUAM1V6", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Trench Coat", "type": "hallucination"}
+{"id": "B00KUAM1V6", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Trench Coat"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B000J2D6LO", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Sleek, sporty", "type": "hallucination"}
+{"id": "B01BUMMCI4", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Floral", "floral"], "pred": "Floral Lace", "type": "wrong_value"}
+{"id": "B001GBMO0Q", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["automatic", "Automatic"], "pred": "Automatic-Self-Wind", "type": "wrong_value"}
+{"id": "B00VU8LBM2", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz"], "pred": "Multi function movement", "type": "wrong_value"}
+{"id": "B0083CYM4W", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pump", "pump"], "pred": "Slingback", "type": "wrong_value"}
+{"id": "B0083CYM4W", "category": "Shoes", "attribute": "Style", "gold": ["Pump", "pump"], "pred": "Bold Attitude", "type": "wrong_value"}
+{"id": "B00EDF65IY", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Moto Jacket", "moto jacket"], "pred": "Moto", "type": "wrong_value"}
+{"id": "B00EDF65IY", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Moto", "moto"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B0077PS81Y", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B0076ZHZ8W", "category": "Dresses", "attribute": "Neckline", "gold": ["Halter", "halter"], "pred": "Jeweled halter", "type": "wrong_value"}
+{"id": "B0076ZHZ8W", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "None mentioned", "type": "hallucination"}
+{"id": "B005H3AVZE", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbud"], "pred": null, "type": "missed"}
+{"id": "B00YYAM4QK", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "<invalid>", "type": "hallucination"}
+{"id": "B01CTQD7W0", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Crew Neck"], "pred": "Crew", "type": "wrong_value"}
+{"id": "B01CTQD7W0", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00NFPFRG4", "category": "Shirts & Tops", "attribute": "Shoulder Style", "gold": null, "pred": "Taped", "type": "hallucination"}
+{"id": "B00KH5UIAU", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Solid", "type": "hallucination"}
+{"id": "B00JMOME6S", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphone"], "pred": "Around-the-Neck", "type": "wrong_value"}
+{"id": "B00JMOME6S", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Hands-free", "type": "wrong_value"}
+{"id": "B019YSILCW", "category": "Dresses", "attribute": "Neckline", "gold": ["Crew Neck", "crew neck"], "pred": "Crew", "type": "wrong_value"}
+{"id": "B019YSILCW", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00GTNQPWO", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Round", "type": "hallucination"}
+{"id": "B007SGEKBY", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphone", "Earbud", "earbuds", "earphones", "EARPHONE", "Earbuds"], "pred": "Stylish", "type": "wrong_value"}
+{"id": "B00W7BPQPE", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "O-Neck", "type": "wrong_value"}
+{"id": "B00FL7A1II", "category": "Shoes", "attribute": "Dance Shoe Style", "gold": null, "pred": "Braided", "type": "hallucination"}
+{"id": "B00CC62KXA", "category": "Shoes", "attribute": "Heel Style", "gold": ["Square Heel"], "pred": "Square", "type": "wrong_value"}
+{"id": "B0029N34NG", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": "Swiss-Automatic", "type": "wrong_value"}
+{"id": "B0029N34NG", "category": "Watches", "attribute": "Watch Movement", "gold": ["Automatic movement"], "pred": "Automatic", "type": "wrong_value"}
+{"id": "B00W8XM1TU", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Oxford Shirt"], "pred": null, "type": "missed"}
+{"id": "B00W8XM1TU", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": null, "type": "missed"}
+{"id": "B00V67DX96", "category": "Shoes", "attribute": "Type", "gold": ["Boot", "booties", "boot"], "pred": null, "type": "missed"}
+{"id": "B00V3RK504", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "<invalid>", "type": "hallucination"}
+{"id": "B00IE3Q0J0", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Chinese automatic", "type": "wrong_value"}
+{"id": "B00IE3Q0J0", "category": "Watches", "attribute": "Watch Movement", "gold": ["Automatic Watch", "automatic watch", "automatic movement"], "pred": "Precise 21 jewels Chinese automatic", "type": "wrong_value"}
+{"id": "B00FZFNA8E", "category": "Watches", "attribute": "Display", "gold": ["Digital", "digital", "LCD"], "pred": "Two-tone LCD", "type": "wrong_value"}
+{"id": "B00FZFNA8E", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz movement"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B00IRLC2BO", "category": "Watches", "attribute": "Mechanical Movement", "gold": null, "pred": "Miyota Japan", "type": "hallucination"}
+{"id": "B01DKCKRRA", "category": "Dresses", "attribute": "Length", "gold": ["Mini"], "pred": "32.2\"", "type": "wrong_value"}
+{"id": "B01DKCKRRA", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Sleeveless", "Tank Dress"], "pred": "Slim", "type": "wrong_value"}
+{"id": "B00OE19PHU", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds", "earphones"], "pred": null, "type": "missed"}
+{"id": "B00OE19PHU", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["bluetooth", "Bluetooth"], "pred": "In-Ear", "type": "wrong_value"}
+{"id": "B00PBI60QE", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Double", "type": "wrong_value"}
+{"id": "B00WY22WYO", "category": "Watches", "attribute": "Mechanical Movement", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B005OKNKPI", "category": "Shoes", "attribute": "Heel Height", "gold": ["Flat", "flat"], "pred": "0.5", "type": "wrong_value"}
+{"id": "B005OKNKPI", "category": "Shoes", "attribute": "Silhouette", "gold": ["Ballet", "flat"], "pred": "slim", "type": "wrong_value"}
+{"id": "B005OKNKPI", "category": "Shoes", "attribute": "Style", "gold": null, "pred": "square toe", "type": "hallucination"}
+{"id": "B00W9A7GHE", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz movement"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B000LPLEEA", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["walking", "Walking"], "pred": "Classic", "type": "wrong_value"}
+{"id": "B000LPLEEA", "category": "Shoes", "attribute": "Type", "gold": ["Shoes", "shoe", "shoes"], "pred": "Walking", "type": "wrong_value"}
+{"id": "B00171GIFC", "category": "Shoes", "attribute": "Type", "gold": ["Shoe", "Shoes", "shoe", "sneaker"], "pred": "Customizable", "type": "wrong_value"}
+{"id": "B00AAUGQHG", "category": "Watches", "attribute": "Display", "gold": ["Digital"], "pred": "Classic Digital", "type": "wrong_value"}
+{"id": "B00AAUGQHG", "category": "Watches", "attribute": "Watch Movement", "gold": null, "pred": "None mentioned", "type": "hallucination"}
+{"id": "B00K8QCKZY", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": "Self-winding Automatic", "type": "wrong_value"}
+{"id": "B00MQ6OKT8", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long sleeves"], "pred": "Long", "type": "wrong_value"}
+{"id": "B00W9IBJ2E", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Henley"], "pred": null, "type": "missed"}
+{"id": "B00W9IBJ2E", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Striped"], "pred": "Dip dye print", "type": "wrong_value"}
+{"id": "B00MUQGWK4", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Cal. KM02L03 automatic mechanical movement", "type": "wrong_value"}
+{"id": "B01EVROQFM", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["short sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B0135K6MYE", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["earbud", "Ear Buds"], "pred": null, "type": "missed"}
+{"id": "B0135K6MYE", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth", "bluetooth"], "pred": "Wireless", "type": "wrong_value"}
+{"id": "B00MSF0I3E", "category": "Shoes", "attribute": "Type", "gold": ["Shoes", "shoes"], "pred": "Skate Shoes", "type": "wrong_value"}
+{"id": "B00LP2HJR4", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pumps", "pump"], "pred": "Pointed Toe", "type": "wrong_value"}
+{"id": "B00LP2HJR4", "category": "Shoes", "attribute": "Style", "gold": ["Pumps", "pump"], "pred": "Classic", "type": "wrong_value"}
+{"id": "B00LP2HJR4", "category": "Shoes", "attribute": "Toe Style", "gold": ["Pointed Toe"], "pred": "Cap", "type": "wrong_value"}
+{"id": "B013UFBY6U", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Leather Jacket", "leather jacket"], "pred": "punk metal", "type": "wrong_value"}
+{"id": "B00DIGTO82", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Brown Dial", "type": "hallucination"}
+{"id": "B00Q480GO2", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "Quartz Movement"], "pred": "Accurate Quartz", "type": "wrong_value"}
+{"id": "B00NILFK4O", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Fleece Windproof Ski Jacket", "soft shell", "travel"], "pred": null, "type": "missed"}
+{"id": "B004J0XUWW", "category": "Watches", "attribute": "Mechanical Movement", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B00LIPETMG", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Down Jacket"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00YVECST2", "category": "Shoes", "attribute": "Type", "gold": null, "pred": "Sneakers", "type": "hallucination"}
+{"id": "B00XM0K5E6", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": "Japanese Automatic", "type": "wrong_value"}
+{"id": "B00JN6USKE", "category": "Watches", "attribute": "Display", "gold": ["Digital", "digital"], "pred": "<invalid>", "type": "wrong_value"}
+{"id": "B00HDZFZD2", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pump"], "pred": "Versatile", "type": "wrong_value"}
+{"id": "B00HDZFZD2", "category": "Shoes", "attribute": "Style", "gold": ["Pump"], "pred": "Sleek, Unique", "type": "wrong_value"}
+{"id": "B00D501VFU", "category": "Dresses", "attribute": "Sleeve Style", "gold": null, "pred": "Embroidered", "type": "hallucination"}
+{"id": "B008BODWQ6", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Long Sleeve", "Long sleeve"], "pred": "Long", "type": "wrong_value"}
+{"id": "B017T9EFH8", "category": "Shoes", "attribute": "Heel Height", "gold": ["Flat", "Flat Sandals", "flat sandal"], "pred": null, "type": "missed"}
+{"id": "B000F2BLU6", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "USB", "type": "hallucination"}
+{"id": "B003UGZ9UW", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Portable", "type": "hallucination"}
+{"id": "B00KWKUQ84", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Cape", "cape"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00DJMD24W", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Leather Moto Jacket", "moto jacket"], "pred": "Moto", "type": "wrong_value"}
+{"id": "B00DJMD24W", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Moto", "moto"], "pred": "Leather", "type": "wrong_value"}
+{"id": "B01A5L0AEE", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pump"], "pred": "Dorothy", "type": "wrong_value"}
+{"id": "B01A5L0AEE", "category": "Shoes", "attribute": "Style", "gold": ["Pump"], "pred": "Gala", "type": "wrong_value"}
+{"id": "B002T1L0ES", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth", "bluetooth"], "pred": "True", "type": "wrong_value"}
+{"id": "B00JHCDN3I", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Plaid"], "pred": "houndstooth", "type": "wrong_value"}
+{"id": "B00JHCDN3I", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Quilted Jacket", "Quilted jacket"], "pred": "Quilted", "type": "wrong_value"}
+{"id": "B005P4P0HO", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Leather Bomber Jacket"], "pred": "Faux Leather Bomber Jacket", "type": "wrong_value"}
+{"id": "B005P4P0HO", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Bomber Jacket", "Bomber"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B0070YNBJG", "category": "Watches", "attribute": "Watch Movement", "gold": ["quartz movement"], "pred": "Miyota® quartz movement (377 battery)", "type": "wrong_value"}
+{"id": "B00J0A1K0K", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": null, "pred": "Gold Leather", "type": "hallucination"}
+{"id": "B00NVHXV8W", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Ankle Boots"], "pred": null, "type": "missed"}
+{"id": "B00NVHXV8W", "category": "Shoes", "attribute": "Type", "gold": ["Boots"], "pred": "Ankle", "type": "wrong_value"}
+{"id": "B00MI6Z5Y0", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress", "maxi"], "pred": "3\"", "type": "wrong_value"}
+{"id": "B00MI6Z5Y0", "category": "Dresses", "attribute": "Pattern", "gold": ["Floral", "floral"], "pred": "allover floral", "type": "wrong_value"}
+{"id": "B01DNCZQUK", "category": "Dresses", "attribute": "Neckline", "gold": ["V-Neck", "V neckline"], "pred": "Sexy V neckline", "type": "wrong_value"}
+{"id": "B01DNCZQUK", "category": "Dresses", "attribute": "Shoulder Style", "gold": null, "pred": "No sleeve", "type": "hallucination"}
+{"id": "B01DNCZQUK", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Sleeveless", "no sleeve"], "pred": null, "type": "missed"}
+{"id": "B00IQ3Y3ZG", "category": "Dresses", "attribute": "Shoulder Style", "gold": null, "pred": "U-neck", "type": "hallucination"}
+{"id": "B018SQGUQU", "category": "Shoes", "attribute": "Boot Style", "gold": null, "pred": "Cold Weather", "type": "hallucination"}
+{"id": "B018SQGUQU", "category": "Shoes", "attribute": "Type", "gold": ["Mid-Calf", "boot", "Boot"], "pred": "Closed", "type": "wrong_value"}
+{"id": "B00TMYPH26", "category": "Dresses", "attribute": "Pattern", "gold": ["Stripe", "Striped"], "pred": "Stripped", "type": "wrong_value"}
+{"id": "B00U7ZWNP8", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Round neckline"], "pred": "Round", "type": "wrong_value"}
+{"id": "B00U7ZWNP8", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Sleeveless"], "pred": "Sleevesless", "type": "wrong_value"}
+{"id": "B00BGLMF64", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Ripstop Active Jacket", "type": "hallucination"}
+{"id": "B00BGLMF64", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Coat", "type": "hallucination"}
+{"id": "B01FSDJT3M", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Running Shoe"], "pred": "Running", "type": "wrong_value"}
+{"id": "B01FSDJT3M", "category": "Shoes", "attribute": "Type", "gold": ["Shoe", "shoe"], "pred": "Rapid rebound cushioning midsole", "type": "wrong_value"}
+{"id": "B011W1Y92U", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve", "long sleeve"], "pred": "Grey long sleeve contrast open back", "type": "wrong_value"}
+{"id": "B00HDQ54Y6", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Floral", "floral"], "pred": "Vintage floral print", "type": "wrong_value"}
+{"id": "B00NTUT7UC", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Casual"], "pred": null, "type": "missed"}
+{"id": "B000G4LD7Y", "category": "Shoes", "attribute": "Boot Style", "gold": null, "pred": "Flyknit", "type": "hallucination"}
+{"id": "B00MSU25GC", "category": "Shoes", "attribute": "Dance Shoe Style", "gold": ["ballroom"], "pred": "Two Point", "type": "wrong_value"}
+{"id": "B00D9W6SAC", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Leopard Print"], "pred": "Leopard", "type": "wrong_value"}
+{"id": "B001DKLC5S", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Plaid"], "pred": "Chili Plaid", "type": "wrong_value"}
+{"id": "B00E5LQD42", "category": "Shoes", "attribute": "Type", "gold": ["Boot", "boots", "boot"], "pred": "Women's", "type": "wrong_value"}
+{"id": "B00FMVRLP4", "category": "Dresses", "attribute": "Length", "gold": null, "pred": "Not specified", "type": "hallucination"}
+{"id": "B01A3CD98E", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Automatic (self-winding)", "type": "wrong_value"}
+{"id": "B01A3CD98E", "category": "Watches", "attribute": "Style", "gold": ["Pocket Watch"], "pred": "Skeleton", "type": "wrong_value"}
+{"id": "B00Q8I0KCQ", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["On-Ear", "On-ear"], "pred": "Foldable and Comfortable Design", "type": "wrong_value"}
+{"id": "B00XJ1YMH4", "category": "Shoes", "attribute": "Silhouette", "gold": ["Pump"], "pred": "Patent", "type": "wrong_value"}
+{"id": "B00DPE8UFK", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "Quartz movement", "quartz movement"], "pred": "Swiss quartz", "type": "wrong_value"}
+{"id": "B00PXMUAW8", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Gold-tone roman numerals accent the dial", "type": "hallucination"}
+{"id": "B019C9IARE", "category": "Watches", "attribute": "Watch Movement", "gold": null, "pred": "Japanese High quality movement", "type": "hallucination"}
+{"id": "B00HFYF3MY", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz movement"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B000095SBE", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "Hands-free", "type": "hallucination"}
+{"id": "B00D2OMKDG", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["On Ear", "on-ear", "padding"], "pred": null, "type": "missed"}
+{"id": "B00D2OMKDG", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Tangle Free Cable", "type": "hallucination"}
+{"id": "B00BQ1G07Y", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "detachable", "type": "hallucination"}
+{"id": "B00ACGIOBO", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Coats & Jackets", "type": "hallucination"}
+{"id": "B00188LDM2", "category": "Shoes", "attribute": "Type", "gold": ["Sandal"], "pred": null, "type": "missed"}
+{"id": "B00JQ0WZRQ", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Plaid"], "pred": "Blues Plaid", "type": "wrong_value"}
+{"id": "B00JQ0WZRQ", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Long", "type": "wrong_value"}
+{"id": "B00ZFLC6BA", "category": "Shoes", "attribute": "Boot Style", "gold": null, "pred": "Flip Flop", "type": "hallucination"}
+{"id": "B015EGRLE2", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["In-Ear"], "pred": null, "type": "missed"}
+{"id": "B015EGRLE2", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Wired", "type": "hallucination"}
+{"id": "B000237CIS", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Tank Top", "tank top"], "pred": null, "type": "missed"}
+{"id": "B00UBNSDW8", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress"], "pred": "Long", "type": "wrong_value"}
+{"id": "B00UBNSDW8", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Long Sleeve"], "pred": "Chiffon", "type": "wrong_value"}
+{"id": "B01GK79EMG", "category": "Shoes", "attribute": "Style", "gold": ["Oxford Dress Shoes", "Formal"], "pred": "Cap Toe", "type": "wrong_value"}
+{"id": "B01GK79EMG", "category": "Shoes", "attribute": "Type", "gold": ["Shoes"], "pred": "Oxford", "type": "wrong_value"}
+{"id": "B003B3OWMA", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": null, "pred": "Classic Boot", "type": "hallucination"}
+{"id": "B002KMICRY", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": null, "pred": "Flat", "type": "hallucination"}
+{"id": "B002KMICRY", "category": "Shoes", "attribute": "Toe Style", "gold": null, "pred": "Round", "type": "hallucination"}
+{"id": "B00MFWKFG0", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Polka Dot", "Polka Dots"], "pred": "Polka Dots Print", "type": "wrong_value"}
+{"id": "B00CJO3A70", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic"], "pred": "Quartz", "type": "wrong_value"}
+{"id": "B00O1UVYPU", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Sport Jogger Style", "type": "wrong_value"}
+{"id": "B018VAD2HS", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Parka Coat"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00J04OV8Y", "category": "Dresses", "attribute": "Neckline", "gold": ["SCOOP NECK", "scoop neckline"], "pred": "scoop", "type": "wrong_value"}
+{"id": "B00J04OV8Y", "category": "Dresses", "attribute": "Pattern", "gold": ["STRIPES", "stripes"], "pred": "horizontal stripes", "type": "wrong_value"}
+{"id": "B015XLS3NQ", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["V Neck"], "pred": "V", "type": "wrong_value"}
+{"id": "B0058T6U1G", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz"], "pred": "Swiss Ronda 715", "type": "wrong_value"}
+{"id": "B00AXVWIQK", "category": "Dresses", "attribute": "Length", "gold": ["Mini"], "pred": null, "type": "missed"}
+{"id": "B00AXVWIQK", "category": "Dresses", "attribute": "Pattern", "gold": ["Striped", "stripes"], "pred": "All over stripes", "type": "wrong_value"}
+{"id": "B000ZLQHRY", "category": "Shoes", "attribute": "Type", "gold": ["Shoes"], "pred": "Soccer Cleat", "type": "wrong_value"}
+{"id": "B00IDD38D2", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Shortsleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B007H4P1F6", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Automatic", "automatic"], "pred": "Precise 24 jewels Japanese automatic movement", "type": "wrong_value"}
+{"id": "B007H4P1F6", "category": "Watches", "attribute": "Watch Movement", "gold": ["automatic movement"], "pred": "Invicta", "type": "wrong_value"}
+{"id": "B00EAM4Y88", "category": "Shoes", "attribute": "Type", "gold": ["Boots", "Boot", "boot"], "pred": "Gore-Tex Insulated Comfort Footwear", "type": "wrong_value"}
+{"id": "B01FRU3QU8", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Tank Top"], "pred": null, "type": "missed"}
+{"id": "B01AHKF9M6", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth", "bluetooth"], "pred": "Wireless", "type": "wrong_value"}
+{"id": "B004444O50", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "True Wireless", "type": "hallucination"}
+{"id": "B00AJIQCSC", "category": "Dresses", "attribute": "Pattern", "gold": null, "pred": "Zebra", "type": "hallucination"}
+{"id": "B0135NESBK", "category": "Shoes", "attribute": "Type", "gold": ["Shoes", "shoes"], "pred": "Soft sole", "type": "wrong_value"}
+{"id": "B018L5QOD2", "category": "Watches", "attribute": "Display", "gold": null, "pred": "Mother of pearl dial with crystal accents at bezel", "type": "hallucination"}
+{"id": "B018L5QOD2", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Round case, 30mm", "type": "hallucination"}
+{"id": "B00QZNJIFY", "category": "Dresses", "attribute": "Length", "gold": ["Hits at knee"], "pred": null, "type": "missed"}
+{"id": "B00QZNJIFY", "category": "Dresses", "attribute": "Neckline", "gold": ["High neckline"], "pred": "High", "type": "wrong_value"}
+{"id": "B00TYORFHO", "category": "Watches", "attribute": "Display", "gold": null, "pred": "Silver & Rose-Gold-Tone", "type": "hallucination"}
+{"id": "B009E7RQN4", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": ["Button Down", "Button down"], "pred": "Button down detail", "type": "wrong_value"}
+{"id": "B009E7RQN4", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Button Down", "Button down"], "pred": "Hi-low hem", "type": "wrong_value"}
+{"id": "B005LSPRZY", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Trench Coat", "type": "hallucination"}
+{"id": "B005LSPRZY", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Trench Coat", "trench coat"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B0169WBNQW", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": null, "type": "missed"}
+{"id": "B00N3IIJMC", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": null, "pred": "Colorful", "type": "hallucination"}
+{"id": "B001GIP3Z2", "category": "Shoes", "attribute": "Style", "gold": ["Fashion Sneaker", "casual"], "pred": "Lamew Fashion Sneaker", "type": "wrong_value"}
+{"id": "B001GIP3Z2", "category": "Shoes", "attribute": "Type", "gold": ["Sneaker"], "pred": "Sneakers", "type": "wrong_value"}
+{"id": "B00G6Q68FS", "category": "Watches", "attribute": "Watch Movement", "gold": null, "pred": "Casio", "type": "hallucination"}
+{"id": "B0056VOM2U", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Retractable Microphone", "type": "hallucination"}
+{"id": "B00NPC4LV4", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Sidehill", "type": "hallucination"}
+{"id": "B015OG6OJ0", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Denim Jacket", "casual", "Denim Coat"], "pred": null, "type": "missed"}
+{"id": "B01EC3DDVI", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earphones", "in Ear", "Earbuds", "earphones", "ear buds", "In-Ear", "Earbud", "earbuds"], "pred": "Sport", "type": "wrong_value"}
+{"id": "B01EC3DDVI", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth", "bluetooth"], "pred": "In-Ear", "type": "wrong_value"}
+{"id": "B00WC0SYEU", "category": "Watches", "attribute": "Display", "gold": null, "pred": "Brown", "type": "hallucination"}
+{"id": "B01FFSKRAO", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds", "In-Ear", "Earphones", "IN-EARS"], "pred": "Sport", "type": "wrong_value"}
+{"id": "B01FFSKRAO", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth"], "pred": "Neckband", "type": "wrong_value"}
+{"id": "B00NAMI0WA", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Down jacket"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B000I28ID6", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["Bluetooth Headphones", "Wireless Headphones", "Bluetooth Headset", "Wireless", "bluetooth", "Bluetooth", "wireless"], "pred": "Wired & Wireless", "type": "wrong_value"}
+{"id": "B00ITF6872", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds"], "pred": "Mini", "type": "wrong_value"}
+{"id": "B00ITF6872", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth", "bluetooth"], "pred": "Stereo", "type": "wrong_value"}
+{"id": "B00XAH1MDY", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "<invalid>", "type": "hallucination"}
+{"id": "B0013F4V7O", "category": "Watches", "attribute": "Mechanical Movement", "gold": null, "pred": "Yes", "type": "hallucination"}
+{"id": "B00DH2HJS4", "category": "Dresses", "attribute": "Length", "gold": ["Mini"], "pred": "Long", "type": "wrong_value"}
+{"id": "B00DH2HJS4", "category": "Dresses", "attribute": "Neckline", "gold": ["Round Neck", "scoop neck"], "pred": "Scoop", "type": "wrong_value"}
+{"id": "B00DH2HJS4", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Long Sleeve", "longsleeve"], "pred": "Round", "type": "wrong_value"}
+{"id": "B017NOPWYO", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Earbuds", "in-ear"], "pred": null, "type": "missed"}
+{"id": "B00BAWP192", "category": "Watches", "attribute": "Watch Movement", "gold": null, "pred": "Swiss", "type": "hallucination"}
+{"id": "B018KX9F1I", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["Wireless", "Bluetooth Headphones"], "pred": null, "type": "missed"}
+{"id": "B005HIS6JC", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Over-The-Ear", "Over-the-Ear"], "pred": null, "type": "missed"}
+{"id": "B00SNKHUIE", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": ["Button Down"], "pred": "Button", "type": "wrong_value"}
+{"id": "B00SNKHUIE", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Button Down", "Collared"], "pred": "Collar", "type": "wrong_value"}
+{"id": "B00SNKHUIE", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["3/4 Sleeve"], "pred": "3/4", "type": "wrong_value"}
+{"id": "B00000JCT8", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": null, "pred": "Hands-Free", "type": "hallucination"}
+{"id": "B01C7X4GFM", "category": "Shoes", "attribute": "Style", "gold": ["Pumps", "pump"], "pred": "Platform Pump", "type": "wrong_value"}
+{"id": "B001DDBTOO", "category": "Watches", "attribute": "Watch Movement", "gold": null, "pred": "Stainless Steel", "type": "hallucination"}
+{"id": "B00X0HLDYW", "category": "Watches", "attribute": "Display", "gold": ["Analog"], "pred": "Green", "type": "wrong_value"}
+{"id": "B00X0HLDYW", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz Movement"], "pred": "Japanese quartz", "type": "wrong_value"}
+{"id": "B012UWGWPM", "category": "Shoes", "attribute": "Heel Height", "gold": ["Flat"], "pred": null, "type": "missed"}
+{"id": "B00PY4XX7E", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": ["Button Down"], "pred": "Button-up", "type": "wrong_value"}
+{"id": "B00PY4XX7E", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Striped", "stripes"], "pred": "Contrast stripes", "type": "wrong_value"}
+{"id": "B01CXINPGM", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Tank Top", "tank top"], "pred": "Racerback", "type": "wrong_value"}
+{"id": "B003R457UE", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Gaming Headset", "XBOX", "ear cup", "Xbox", "ear pads", "gaming headset"], "pred": "Fold-up Hinged Design", "type": "wrong_value"}
+{"id": "B00HVCUIUC", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement"], "pred": "Swiss quartz", "type": "wrong_value"}
+{"id": "B00RFCBZ1E", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Ankle Boots"], "pred": "2.4''", "type": "wrong_value"}
+{"id": "B0002H6XNO", "category": "Shirts & Tops", "attribute": "Pattern", "gold": null, "pred": "Most Wanted Squirrels", "type": "hallucination"}
+{"id": "B00CO6OLG2", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Moto Jacket"], "pred": "Quilted Moto", "type": "wrong_value"}
+{"id": "B00CO6OLG2", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Moto"], "pred": "Coat", "type": "wrong_value"}
+{"id": "B00IGBCJY0", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Linden", "type": "hallucination"}
+{"id": "B00VQXTJ70", "category": "Shoes", "attribute": "Type", "gold": null, "pred": "Shoes", "type": "hallucination"}
+{"id": "B01DD0V1M4", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Round Neck", "round neck"], "pred": "Round", "type": "wrong_value"}
+{"id": "B01DD0V1M4", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Batwing", "type": "wrong_value"}
+{"id": "B002LIC9S0", "category": "Shoes", "attribute": "Heel Height", "gold": ["stiletto", "high heels"], "pred": "Approx. 6'' Tall", "type": "wrong_value"}
+{"id": "B002LIC9S0", "category": "Shoes", "attribute": "Silhouette", "gold": ["stiletto"], "pred": "Open Toe", "type": "wrong_value"}
+{"id": "B00PVULO54", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Trucker Jacket", "Denim Jacket", "Moto Jacket"], "pred": "Trucker", "type": "wrong_value"}
+{"id": "B00PVULO54", "category": "Coats & Jackets", "attribute": "Type", "gold": ["Moto"], "pred": "Jacket", "type": "wrong_value"}
+{"id": "B016ML1B30", "category": "Watches", "attribute": "Display", "gold": null, "pred": "silver", "type": "hallucination"}
+{"id": "B016ML1B30", "category": "Watches", "attribute": "Watch Movement", "gold": ["Quartz", "quartz movement", "Quartz Movement"], "pred": "Japanese-quartz", "type": "wrong_value"}
+{"id": "B00MNUDG3S", "category": "Shoes", "attribute": "Heel Style", "gold": null, "pred": "Full-grain leather", "type": "hallucination"}
+{"id": "B017NO8HF0", "category": "Dresses", "attribute": "Length", "gold": ["Maxi Dress"], "pred": null, "type": "missed"}
+{"id": "B016Y57X3Q", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Leopard Print", "leopard print"], "pred": "Leopard", "type": "wrong_value"}
+{"id": "B00DH3LA5G", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Coats & Jackets", "type": "hallucination"}
+{"id": "B01H5N6WZ6", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["Hiking Shoe"], "pred": "Women's", "type": "wrong_value"}
+{"id": "B01H5N6WZ6", "category": "Shoes", "attribute": "Type", "gold": ["Shoe"], "pred": "Hiking", "type": "wrong_value"}
+{"id": "B00MNSO2DS", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["WIRED"], "pred": "3.5mm", "type": "wrong_value"}
+{"id": "B007PL248S", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["Wireless"], "pred": "<invalid>", "type": "wrong_value"}
+{"id": "B01AF2HK3W", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Pique Polo", "polo"], "pred": null, "type": "missed"}
+{"id": "B01AF2HK3W", "category": "Shirts & Tops", "attribute": "Sleeve Style", "gold": ["Short Sleeve"], "pred": "Short", "type": "wrong_value"}
+{"id": "B00AHH74IC", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Mid Jacket", "type": "hallucination"}
+{"id": "B00L2OQ1W4", "category": "Coats & Jackets", "attribute": "Type", "gold": null, "pred": "Rain Jacket", "type": "hallucination"}
+{"id": "B015KJXOW6", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["in-ear", "earbuds"], "pred": "Sport", "type": "wrong_value"}
+{"id": "B015KJXOW6", "category": "Headphones & Headsets", "attribute": "Wireless Type", "gold": ["Bluetooth", "bluetooth"], "pred": "One pair two Multipoint", "type": "wrong_value"}

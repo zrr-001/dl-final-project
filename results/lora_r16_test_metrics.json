@@ -1,0 +1,97 @@
+{
+  "n_products": 1002,
+  "n_slots": 1735,
+  "exact": {
+    "precision": 0.9586,
+    "recall": 0.969,
+    "f1": 0.9638
+  },
+  "normalized": {
+    "precision": 0.9603,
+    "recall": 0.9707,
+    "f1": 0.9655
+  },
+  "token_f1_on_valued_slots": 0.9783,
+  "null_accuracy": 0.9593,
+  "hallucination_rate": 0.0407,
+  "format": {
+    "parse_error_rate": 0.0,
+    "perfect_format_rate": 1.0,
+    "extra_keys_rate": 0.0,
+    "missing_keys_rate": 0.0,
+    "duplicate_keys_rate": 0.0,
+    "invalid_value_rate": 0.0
+  },
+  "per_category_normalized": {
+    "Coats & Jackets": {
+      "precision": 0.918,
+      "recall": 0.9438,
+      "f1": 0.9307
+    },
+    "Dresses": {
+      "precision": 0.9746,
+      "recall": 0.9697,
+      "f1": 0.9722
+    },
+    "Headphones & Headsets": {
+      "precision": 0.9617,
+      "recall": 0.9888,
+      "f1": 0.9751
+    },
+    "Shirts & Tops": {
+      "precision": 0.9585,
+      "recall": 0.9674,
+      "f1": 0.963
+    },
+    "Shoes": {
+      "precision": 0.9685,
+      "recall": 0.9641,
+      "f1": 0.9663
+    },
+    "Watches": {
+      "precision": 0.9757,
+      "recall": 0.9901,
+      "f1": 0.9829
+    }
+  },
+  "per_attribute_accuracy": {
+    "Coats & Jackets | Pattern": 0.9859,
+    "Coats & Jackets | Style": 0.8222,
+    "Coats & Jackets | Type": 1.0,
+    "Dresses | Length": 0.9753,
+    "Dresses | Neckline": 0.9844,
+    "Dresses | Pattern": 0.9623,
+    "Dresses | Shoulder Style": 1.0,
+    "Dresses | Sleeve Style": 0.9767,
+    "Headphones & Headsets | Connectivity": 0.9785,
+    "Headphones & Headsets | Style": 0.9528,
+    "Headphones & Headsets | Wireless Type": 1.0,
+    "Shirts & Tops | Active Style": 0.9167,
+    "Shirts & Tops | Fastening Style": 0.9706,
+    "Shirts & Tops | Neckline": 0.9405,
+    "Shirts & Tops | Pattern": 0.9556,
+    "Shirts & Tops | Shoulder Style": 1.0,
+    "Shirts & Tops | Sleeve Style": 1.0,
+    "Shoes | Athletic Shoe Style": 0.9697,
+    "Shoes | Baby Department": 1.0,
+    "Shoes | Boot Style": 1.0,
+    "Shoes | Dance Shoe Style": 1.0,
+    "Shoes | Heel Height": 0.9545,
+    "Shoes | Heel Style": 0.95,
+    "Shoes | Pattern": 1.0,
+    "Shoes | Shaft Height": 0.8824,
+    "Shoes | Silhouette": 0.9762,
+    "Shoes | Style": 0.9444,
+    "Shoes | Toe Style": 1.0,
+    "Shoes | Type": 0.9773,
+    "Watches | Display": 0.9684,
+    "Watches | Mechanical Movement": 0.9836,
+    "Watches | Style": 0.9697,
+    "Watches | Watch Movement": 0.9897
+  },
+  "error_counts": {
+    "missed": 9,
+    "hallucination": 22,
+    "wrong_value": 26
+  }
+}

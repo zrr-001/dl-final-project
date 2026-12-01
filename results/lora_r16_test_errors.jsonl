@@ -1,0 +1,57 @@
+{"id": "B000IB2T78", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Cotton Weekender Jacket"], "pred": null, "type": "missed"}
+{"id": "B00JIGQKQ0", "category": "Watches", "attribute": "Mechanical Movement", "gold": ["Manual"], "pred": null, "type": "missed"}
+{"id": "B00JJ2A4TC", "category": "Shoes", "attribute": "Type", "gold": null, "pred": "Ankle Strap", "type": "hallucination"}
+{"id": "B00OP1YWS6", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Leather Blazer Coat Jacket"], "pred": "Leather Blazer", "type": "wrong_value"}
+{"id": "B00V67YMXW", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Ankle"], "pred": "Ankle High", "type": "wrong_value"}
+{"id": "B00V67YMXW", "category": "Shoes", "attribute": "Type", "gold": null, "pred": "Sneakers", "type": "hallucination"}
+{"id": "B01A81RH74", "category": "Coats & Jackets", "attribute": "Pattern", "gold": ["Leopard Pattern"], "pred": "Leopard", "type": "wrong_value"}
+{"id": "B004XF7G3C", "category": "Watches", "attribute": "Display", "gold": null, "pred": "Heartbeat", "type": "hallucination"}
+{"id": "B0043EVI4G", "category": "Shirts & Tops", "attribute": "Neckline", "gold": null, "pred": "Crew", "type": "hallucination"}
+{"id": "B0131I6XGC", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Twill Varsity-Style Jacket", "twill jacket"], "pred": null, "type": "missed"}
+{"id": "B0117NHAQ0", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Emoji"], "pred": null, "type": "missed"}
+{"id": "B00DZ8L04E", "category": "Shoes", "attribute": "Silhouette", "gold": ["Stiletto"], "pred": "Pumps", "type": "wrong_value"}
+{"id": "B01CDMSX5G", "category": "Shirts & Tops", "attribute": "Fastening Style", "gold": ["Hawaiian Shirt"], "pred": "Hawaiian", "type": "wrong_value"}
+{"id": "B0184DR48K", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Fleece Mock Neck Jacket"], "pred": "Fleece Mock Neck", "type": "wrong_value"}
+{"id": "B00M1NEUKK", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "Acoustic Noise Cancelling", "type": "hallucination"}
+{"id": "B00EYPOLXY", "category": "Dresses", "attribute": "Neckline", "gold": ["Sweetheart Bust", "sweetheart neckline"], "pred": "Sweetheart", "type": "wrong_value"}
+{"id": "B00APYBCO4", "category": "Dresses", "attribute": "Pattern", "gold": ["Stripe Maxi Dress"], "pred": "Stripe", "type": "wrong_value"}
+{"id": "B01CUH8BVU", "category": "Dresses", "attribute": "Length", "gold": ["Cami Dress"], "pred": null, "type": "missed"}
+{"id": "B01CUH8BVU", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Cami Dress"], "pred": null, "type": "missed"}
+{"id": "B013PFFVF0", "category": "Dresses", "attribute": "Length", "gold": ["Long", "Long Dress"], "pred": "Long Evening Formal Cocktail Party Dress", "type": "wrong_value"}
+{"id": "B00AA5HHQA", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Ski Jacket", "type": "hallucination"}
+{"id": "B000I6KUNS", "category": "Watches", "attribute": "Watch Movement", "gold": null, "pred": "Quartz", "type": "hallucination"}
+{"id": "B014DQX5CG", "category": "Shirts & Tops", "attribute": "Active Style", "gold": ["Golf"], "pred": "Disc Golf", "type": "wrong_value"}
+{"id": "B00ENEKIAG", "category": "Watches", "attribute": "Display", "gold": ["Digital"], "pred": "Day", "type": "wrong_value"}
+{"id": "B00PIVD9BI", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "earlobe", "type": "hallucination"}
+{"id": "B01BOBEG4E", "category": "Coats & Jackets", "attribute": "Style", "gold": ["with a T-shirt and flared jeans"], "pred": "Bomber Jacket", "type": "wrong_value"}
+{"id": "B003YC2IS8", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Lightweight Full Zip Thermabase Jacket", "type": "hallucination"}
+{"id": "B00LJOXEFY", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["button down"], "pred": "Oxford", "type": "wrong_value"}
+{"id": "B014P7Z8JQ", "category": "Headphones & Headsets", "attribute": "Style", "gold": ["Gaming", "PlayStation", "gaming headset"], "pred": "Earphone", "type": "wrong_value"}
+{"id": "B00GNPXMDS", "category": "Shoes", "attribute": "Heel Height", "gold": ["High Heels"], "pred": "Stiletto", "type": "wrong_value"}
+{"id": "B01BTBZESQ", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Leather Duffle Trench Coat", "type": "hallucination"}
+{"id": "B00MMOBB2S", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Oxford Dress Shirt", "dress shirt", "Button down", "Point collar", "Button-down"], "pred": "Oxford", "type": "wrong_value"}
+{"id": "B00TKNKUT4", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "earmuffs", "type": "hallucination"}
+{"id": "B007BLVBM2", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Fleece Pullover Jacket", "pullover"], "pred": "Fleece Pullover", "type": "wrong_value"}
+{"id": "B00M9XHUCC", "category": "Shoes", "attribute": "Style", "gold": ["Wingtip"], "pred": null, "type": "missed"}
+{"id": "B00FN2QWS4", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Bomber Jacket", "type": "hallucination"}
+{"id": "B000FVZ2QQ", "category": "Headphones & Headsets", "attribute": "Style", "gold": null, "pred": "TV Headphones", "type": "hallucination"}
+{"id": "B00TIX1TTQ", "category": "Dresses", "attribute": "Sleeve Style", "gold": ["Cami Bodycon Midi Dress", "Sleeveless"], "pred": "Strappy", "type": "wrong_value"}
+{"id": "B00MSJT1HO", "category": "Watches", "attribute": "Display", "gold": null, "pred": "Touch Screen", "type": "hallucination"}
+{"id": "B009IUHIKI", "category": "Shoes", "attribute": "Athletic Shoe Style", "gold": ["walking"], "pred": null, "type": "missed"}
+{"id": "B00591B040", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Motorcycle Jacket"], "pred": "Shearling Motorcycle Jacket", "type": "wrong_value"}
+{"id": "B018RU7DUO", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "snowboard jacket", "type": "hallucination"}
+{"id": "B01CDYODFS", "category": "Coats & Jackets", "attribute": "Style", "gold": ["everyday"], "pred": "Cotton Coat", "type": "wrong_value"}
+{"id": "B00KH5UIAU", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Snowboarding Jacket", "type": "hallucination"}
+{"id": "B00CC62KXA", "category": "Shoes", "attribute": "Heel Style", "gold": ["Square Heel"], "pred": null, "type": "missed"}
+{"id": "B00YSGGURE", "category": "Shirts & Tops", "attribute": "Neckline", "gold": null, "pred": "Crew", "type": "hallucination"}
+{"id": "B004J0XUWW", "category": "Watches", "attribute": "Style", "gold": null, "pred": "Wrist", "type": "hallucination"}
+{"id": "B00BGLMF64", "category": "Coats & Jackets", "attribute": "Style", "gold": null, "pred": "Active Jacket", "type": "hallucination"}
+{"id": "B00D9W6SAC", "category": "Shirts & Tops", "attribute": "Pattern", "gold": ["Leopard Print"], "pred": "Leopard", "type": "wrong_value"}
+{"id": "B01GK79EMG", "category": "Shoes", "attribute": "Style", "gold": ["Oxford Dress Shoes", "Formal"], "pred": "Oxford", "type": "wrong_value"}
+{"id": "B00AJIQCSC", "category": "Dresses", "attribute": "Pattern", "gold": null, "pred": "Zebra", "type": "hallucination"}
+{"id": "B015OG6OJ0", "category": "Coats & Jackets", "attribute": "Style", "gold": ["Denim Jacket", "casual", "Denim Coat"], "pred": "Hooded", "type": "wrong_value"}
+{"id": "B01C7FNGSI", "category": "Shirts & Tops", "attribute": "Active Style", "gold": null, "pred": "Work", "type": "hallucination"}
+{"id": "B00XAH1MDY", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": null, "pred": "Corded", "type": "hallucination"}
+{"id": "B00SNKHUIE", "category": "Shirts & Tops", "attribute": "Neckline", "gold": ["Button Down", "Collared"], "pred": "Collar", "type": "wrong_value"}
+{"id": "B00RFCBZ1E", "category": "Shoes", "attribute": "Shaft Height", "gold": ["Ankle Boots"], "pred": "Mid-heel", "type": "wrong_value"}
+{"id": "B00MNSO2DS", "category": "Headphones & Headsets", "attribute": "Connectivity", "gold": ["WIRED"], "pred": "WIRELESS", "type": "wrong_value"}
